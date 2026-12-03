@@ -2,6 +2,7 @@
   "categories": [
     { "id": "workout", "name": "筋トレ", "icon": "💪" },
     { "id": "tech", "name": "AI・テック", "icon": "🤖" },
+    { "id": "agipill", "name": "AGIピル", "icon": "💊" },
     { "id": "kyoyo", "name": "教養", "icon": "📚" },
     { "id": "programming", "name": "プログラミング", "icon": "💻" },
     { "id": "work", "name": "仕事", "icon": "💼" },
@@ -32,6 +33,7 @@
     { "type": "channel", "id": "UCPa0bvFsR1mbBpk5mIPFGLA", "name": "英語・生活力：Vincent Chan（お金の管理）", "category": "home", "limit": "all", "since": "2024-01-01", "minViews": 300000, "minDuration": 180, "titleMatch": "budget|money|paycheck|save|saving|spend|frugal|finance" },
     { "type": "channel", "id": "UC8fTn4DsxlAlql3OXJ8syRA", "name": "海外Yパパ", "category": "kyoyo", "limit": "all", "sleep": true },
     { "type": "channel", "id": "UCFy2R0BE58JGfJuM5jUd4Yg", "name": "本気AI", "category": "tech", "limit": "all" },
+    { "type": "channel", "id": "UCobPBtjfy1SOZvdFOjTtItw", "name": "AGIピル", "category": "agipill", "limit": "all" },
     { "type": "channel", "id": "UCvgu192Lj45KxguobrEt69g", "name": "Salesforceおたく", "category": "work", "limit": "all" },
     { "type": "videos", "id": "salesforce-cli", "name": "Salesforce CLI（sf）入門", "category": "work",
       "ids": ["2EwZY5UX7fo", "Wmt8OGaUk9E", "WpdL8bAlIbY", "12T0g8rhRLw", "madDyi_EjYY", "MjbslTyZ738"] },

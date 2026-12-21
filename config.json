@@ -1,8 +1,9 @@
 {
   "categories": [
+    { "id": "agipill", "name": "AGIピル", "icon": "💊" },
+    { "id": "mine", "name": "自分のチャンネル", "icon": "🎬" },
     { "id": "workout", "name": "筋トレ", "icon": "💪" },
     { "id": "tech", "name": "AI・テック", "icon": "🤖" },
-    { "id": "agipill", "name": "AGIピル", "icon": "💊" },
     { "id": "kyoyo", "name": "教養", "icon": "📚" },
     { "id": "programming", "name": "プログラミング", "icon": "💻" },
     { "id": "work", "name": "仕事", "icon": "💼" },
@@ -33,6 +34,9 @@
     { "type": "channel", "id": "UCPa0bvFsR1mbBpk5mIPFGLA", "name": "英語・生活力：Vincent Chan（お金の管理）", "category": "home", "limit": "all", "since": "2024-01-01", "minViews": 300000, "minDuration": 180, "titleMatch": "budget|money|paycheck|save|saving|spend|frugal|finance" },
     { "type": "channel", "id": "UC8fTn4DsxlAlql3OXJ8syRA", "name": "海外Yパパ", "category": "kyoyo", "limit": "all", "sleep": true },
     { "type": "channel", "id": "UCFy2R0BE58JGfJuM5jUd4Yg", "name": "本気AI", "category": "tech", "limit": "all" },
+    { "type": "channel", "id": "UCiMIWLLPUTnR-Rd874VQjWg", "name": "心がかるくなる1分", "category": "mine", "limit": "all" },
+    { "type": "channel", "id": "UC8t8ZzTHB1INS7ZzZ6X65hw", "name": "One Day in Japan（日本語を学ぶ）", "category": "mine", "limit": "all" },
+    { "type": "channel", "id": "UCRNuSOw3WLt_q1dCFicuG-Q", "name": "物語でおぼえる英語", "category": "mine", "limit": "all" },
     { "type": "channel", "id": "UCobPBtjfy1SOZvdFOjTtItw", "name": "AGIピル", "category": "agipill", "limit": "all" },
     { "type": "channel", "id": "UCrDwWp7EBBv4NwvScIpBDOA", "name": "英語・Claude：Anthropic（公式）", "category": "tech", "limit": 30, "since": "2025-01-01", "minDuration": 240 },
     { "type": "channel", "id": "UCMwVTLZIRRUyyVrkjDpn4pA", "name": "英語・AIコーディング：Cole Medin", "category": "tech", "limit": 30, "since": "2025-01-01", "minDuration": 240 },

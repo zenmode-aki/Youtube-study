@@ -17,6 +17,7 @@
 
 - `type`：`channel`（チャンネル）か `playlist`（再生リスト）
 - `limit`：取得する本数。最新から数える。`"all"` で全部
+- `shorts`：`true` ならショートも入れる（自分のチャンネルだけ）
 - `category`：`categories` の `id` のどれか
 
 ## 手元で動かす

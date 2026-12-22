@@ -28,12 +28,13 @@ Object.assign(prefs, { speed: 1, hideWatched: false, autoNext: true, repeat: "of
 const savePrefs = () => store.set("study:prefs", prefs);
 
 // ---------- AI・テック ----------
-// 海外Yパパの動画のうち、題名が AI・テックの話のものを「🤖 AI・テック」の枠にも並べる（教養の海外Yパパにも残る）
+// 海外Yパパは、題名が AI・テックの話の動画だけを「🤖 AI・テック」に並べる。ほかの動画は一覧に出さず、おやすみモードでだけ流す（2026-12-23）
 const TECH_RE = /AI|ＡＩ|人工知能|ChatGPT|GPT|Claude|Gemini|OpenAI|Anthropic|DeepSeek|生成|ロボット|テック|半導体|NVIDIA|エヌビディア|TPU|テスラ|xAI|SpaceX|Apple|iPhone|Google|マイクロソフト|Microsoft|スマホ|デジタル|技術|EV|電気自動車|自動運転|量子|ビットコイン|暗号|プログラ|エンジニア|データセンター|サーバ|サイバー|ハッカー|詐欺システム|プロンプト|バックドア/;
 const yPapa = DATA.sources.find((s) => s.id === "UC8fTn4DsxlAlql3OXJ8syRA");
 if (yPapa) {
   if (!DATA.categories.some((c) => c.id === "tech")) DATA.categories.splice(0, 0, { id: "tech", name: "AI・テック", icon: "🤖" });
-  DATA.sources.push({ ...yPapa, key: yPapa.key + ":tech", name: "海外Yパパ（AI・テック）", category: "tech", sleep: false, alias: true,
+  DATA.sources = DATA.sources.filter((s) => s !== yPapa);
+  DATA.sources.push({ ...yPapa, key: yPapa.key + ":tech", name: "海外Yパパ（AI・テック）", category: "tech", sleep: false,
     videos: yPapa.videos.filter((v) => TECH_RE.test(v.title)) });
 }
 
@@ -48,8 +49,7 @@ const pctOf = (v) => {
   if (p.watched) return 100;
   return Math.min(100, Math.round(((p.w || 0) / (p.d || v.duration || 1)) * 100));
 };
-// 「すべて」「続きから」「視聴済み」などでは、AI・テックの枠に重ねて並べた分を数えない
-const uniqueVideos = allVideos.filter((v) => !v.source.alias);
+const uniqueVideos = allVideos;
 const inProgress = (v) => !progress[v.id]?.watched && pctOf(v) > 0;
 // 歌：「音楽」の分類の動画と、おやすみモードのチャンネル（海外Yパパ）で題名が歌っぽい動画
 const SONG_RE = /歌|ソング|MV|ミュージカル|ラップ|【音楽のみ】/;
@@ -644,7 +644,7 @@ $("speeds").addEventListener("click", (e) => {
 // 寝ながら聞くものなので、ポイントや視聴%には数えない。
 const SLEEP_MINUTES = [30, 60, 90, 120, 180, 240, 300, 360];
 const FADE_SEC = 5 * 60; // 最後の5分で音量を少しずつ下げる
-const sleepVideos = uniqueVideos.filter((v) => v.source.sleep);
+const sleepVideos = (yPapa?.videos ?? []).map((v, i) => ({ ...v, source: yPapa, order: i }));
 const sleepHistory = store.get("study:sleepHistory", []); // 最近おやすみモードで流した動画ID
 let sleepPlayer = null;
 let sleepQueue = [];

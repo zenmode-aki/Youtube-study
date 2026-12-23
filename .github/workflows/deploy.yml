@@ -1,4 +1,4 @@
-# push したとき・毎朝6時（日本時間）・手動実行のときに、
+# push したとき・毎日 6:00・9:30・18:00（日本時間）・手動実行のときに、
 # 最新の動画を取得して GitHub Pages に公開する
 name: Deploy
 
@@ -7,6 +7,8 @@ on:
     branches: [main]
   schedule:
     - cron: "0 21 * * *"
+    - cron: "30 0 * * *"
+    - cron: "0 9 * * *"
   workflow_dispatch:
 
 permissions:

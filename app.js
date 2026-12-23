@@ -229,7 +229,7 @@ function renderNav() {
     ${item("watched", null, "✓ 視聴済み", uniqueVideos.filter((v) => progress[v.id]?.watched).length)}
   </div>`;
   for (const c of DATA.categories) {
-    const sources = DATA.sources.filter((s) => s.category === c.id && s.videos.length);
+    const sources = DATA.sources.filter((s) => s.category === c.id && (s.videos.length || c.id === "mine")); // 自分のチャンネルは、動画が0本でも並べる
     if (!sources.length) continue;
     html += `<div class="nav-group"><div class="nav-label">${c.name}</div>
       ${item("category", c.id, `${c.icon} ${c.name}すべて`, count((v) => v.source.category === c.id))}
@@ -349,6 +349,11 @@ function render() {
   const avg = list.length ? Math.round(list.reduce((n, v) => n + pctOf(v), 0) / list.length) : 0;
   $("subtitle").textContent = `${list.length}本 · 合計 約${Math.round(totalSec / 3600)}時間 · 視聴済み ${done}本 · 達成率 ${avg}%`;
   $("empty").hidden = list.length > 0;
+  // 自分のチャンネルを開いたときは、YouTube のページへのリンクを出す
+  const own = view.type === "source" ? DATA.sources.find((s) => s.key === view.id && s.category === "mine") : null;
+  $("ownLink").hidden = !own;
+  if (own) $("ownLink").href = `https://www.youtube.com/channel/${encodeURIComponent(own.id)}`;
+  $("empty").textContent = own && !own.videos.length ? "このチャンネルの動画は、まだありません。公開されたら、ここに並びます。" : "動画が見つかりませんでした。";
   $("shufflePlay").disabled = list.length < 2;
   $("grid").innerHTML = list.map((v, i) => {
     const watched = progress[v.id]?.watched;

@@ -29,7 +29,7 @@ npm start       # http://localhost:5173 で開く
 
 ## 本番（GitHub Pages）
 
-`main` に push すると GitHub Actions が動いて公開される。毎朝6時（日本時間）にも動画を取り直して公開し直す。
+`main` に push すると GitHub Actions が動いて公開される。毎日 6:00・9:30・18:00（日本時間）にも動画を取り直して公開し直す。
 APIキーはリポジトリの Secrets（`YOUTUBE_API_KEY`）に入れてあり、公開されるファイルには含まれない。
 
 ## 2026-12-23 に外したもの

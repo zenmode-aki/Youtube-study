@@ -759,3 +759,18 @@ renderShuffle();
 renderRepeat();
 renderSleepTimer();
 render();
+
+// ---------- 1本だけ見るリンク ----------
+// #v=動画ID で開くと、自分のチャンネルの動画だけを並べて、その1本を開く。YouTube のおすすめは出ない（2026-12-24）
+function openFromHash() {
+  const id = new URLSearchParams(location.hash.slice(1)).get("v");
+  if (!id) return;
+  view = { type: "category", id: "mine" };
+  $("search").value = "";
+  render();
+  const i = currentList.findIndex((v) => v.id === id);
+  if (i >= 0) startPlayback(i);
+  else toast("この動画は、まだここに入っていません。6:00・9:30・18:00 に取り直します。");
+}
+window.addEventListener("hashchange", openFromHash);
+openFromHash();

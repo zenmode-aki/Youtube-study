@@ -2,6 +2,7 @@
   "categories": [
     { "id": "agipill", "name": "AGIピル", "icon": "💊" },
     { "id": "mine", "name": "自分のチャンネル", "icon": "🎬" },
+    { "id": "idea", "name": "動画のヒント", "icon": "💡" },
     { "id": "workout", "name": "筋トレ", "icon": "💪" },
     { "id": "tech", "name": "AI・テック", "icon": "🤖" },
     { "id": "mental", "name": "メンタル", "icon": "🌿" },
@@ -60,6 +61,11 @@
     { "type": "channel", "id": "UCNIy6zQyP7SuLEIaiwymfUA", "name": "藤井 風", "artist": "藤井 風", "category": "music", "limit": "all", "minViews": 10000000, "titleMatch": "any" },
     { "type": "channel", "id": "UCUCeZaZeJbEYAAzvMgrKOPQ", "name": "米津玄師", "artist": "米津玄師", "category": "music", "limit": "all", "minViews": 10000000, "titleMatch": "any" },
     { "type": "channel", "id": "UCR3r-lCLAtrTcr1IvQVQycA", "name": "eill", "artist": "eill", "category": "music", "limit": "all", "minViews": 10000000, "titleMatch": "any" },
+
+    { "type": "videos", "id": "idea-sakurai", "name": "桜井政博のゲーム作るには（2〜3分）", "category": "idea",
+      "ids": ["7wbsGgawZVk", "7vGEEUjCJdY", "EDs5n39sRFc", "IUK8_lZrb-I", "NT4J4aPW6nE", "ckXWpIC0Xzg", "JV3KOJ_Z4Vs", "u3phczQfi90", "nPq81W4-sZM", "9pNhyG_5d08", "qs2uLxQDdb0", "fyJfldsCAyE"] },
+    { "type": "videos", "id": "idea-frame", "name": "映画の見せ方（英語）", "category": "idea",
+      "ids": ["3FOzD4Sfgag", "oz49vQwSoTE", "UWEjxkkB8Xs"] },
 
     { "type": "videos", "id": "squat", "name": "音楽でスクワット（竹脇まりな）", "category": "workout",
       "ids": ["4-DmXKf9Bqc", "1xh3QdobG7Y", "HjzRoLRngDE", "u0jaIWcN7Ak", "oC8UTa-puU4", "bN64wRGIUhE"] },

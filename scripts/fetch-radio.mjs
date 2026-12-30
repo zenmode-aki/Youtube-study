@@ -32,10 +32,12 @@ for (const show of config.shows) {
     const xml = await res.text();
     const skip = show.skip && new RegExp(show.skip, "i");
     const episodes = (xml.match(/<item[\s>][\s\S]*?<\/item>/g) ?? []).map((item) => {
-      const url = decode(item.match(/<enclosure[^>]*\surl="([^"]+)"/)?.[1] ?? "");
+      // BBC は http の場所を配っているが、https でも同じ音声が開ける
+      const url = decode(item.match(/<enclosure[^>]*\surl="([^"]+)"/)?.[1] ?? "")
+        .replace(/^http:\/\/open\.live\.bbc\.co\.uk\//, "https://open.live.bbc.co.uk/").replace("/proto/http/", "/proto/https/");
       return {
         id: `${show.id}:${tag(item, "guid") || url}`,
-        title: tag(item, "title"),
+        title: decode(tag(item, "title")).replace(show.trim ? new RegExp(show.trim) : /$^/, "").trim(),
         url,
         date: new Date(tag(item, "pubDate")).toISOString(),
         duration: seconds(tag(item, "itunes:duration")),
@@ -44,7 +46,7 @@ for (const show of config.shows) {
       .sort((a, b) => b.date.localeCompare(a.date))
       .slice(0, show.limit ?? 30);
     if (!episodes.length) throw new Error("0本でした");
-    shows.push({ id: show.id, name: show.name, by: show.by, note: show.note, link: decode(xml.match(/<link>([^<]+)<\/link>/)?.[1] ?? ""), episodes });
+    shows.push({ id: show.id, name: show.name, lang: show.lang, note: show.note, art: show.art, link: decode(xml.match(/<link>([^<]+)<\/link>/)?.[1] ?? ""), episodes });
     console.log(`✔ ${show.name}: ${episodes.length}本`);
   } catch (e) {
     const before = old.shows.find((s) => s.id === show.id);

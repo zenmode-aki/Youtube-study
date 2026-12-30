@@ -1,8 +1,9 @@
 {
   "shows": [
-    {"id": "kensuu", "name": "けんすうスピーク", "by": "けんすう", "note": "AI時代の生き残り方・考え方を長く語る", "rss": "https://anchor.fm/s/10a4dac28/podcast/rss", "minDuration": 600, "limit": 40, "skip": "ゲスト|対談"},
-    {"id": "creatorsai", "name": "クリエイターズAI", "by": "gamaccho", "note": "AIと映像づくりの話（語りはAIの声）", "rss": "https://rss.listen.style/p/creators-ai/rss", "minDuration": 180, "limit": 80},
-    {"id": "mimiai", "name": "耳で学ぶAI", "by": "矢野哲平", "note": "AIの新しい話を、やさしくまとめる", "rss": "https://anchor.fm/s/f01dd6e8/podcast/rss", "minDuration": 480, "limit": 40, "skip": "ゲスト|対談"},
-    {"id": "awoahiru", "name": "AIで、なんとかなるラジヲ。", "by": "アヲアヒル", "note": "AIで仕事と創作をためす途中の声", "rss": "https://anchor.fm/s/10dc17f24/podcast/rss", "minDuration": 480, "limit": 40, "skip": "ゲスト|対談"}
+    {"id": "creatorsai", "lang": "ja", "name": "クリエイターズAI", "note": "AIと映像づくりの話。語りはAIの声", "rss": "https://rss.listen.style/p/creators-ai/rss", "limit": 80, "minDuration": 180, "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e0/6d/f2/e06df20a-b186-8a0d-3215-4e553b6936c5/mza_8479580077261734974.png/300x300bb.jpg"},
+    {"id": "mimiai", "lang": "ja", "name": "耳で学ぶAI", "note": "AIの新しい話を、やさしくまとめる", "rss": "https://anchor.fm/s/f01dd6e8/podcast/rss", "limit": 60, "minDuration": 480, "skip": "ゲスト|対談", "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/c7/46/35c74636-e546-b2de-f7ef-ffaa2636360b/mza_16592543042756427324.jpg/300x300bb.jpg"},
+    {"id": "storysteps", "lang": "en", "name": "Story Steps", "note": "名作をとてもやさしい英語で（A2）", "rss": "https://anchor.fm/s/10ddb708c/podcast/rss", "limit": 40, "minDuration": 300, "trim": " [–|] (?:Full Audiobook|Slow English|Easy English|Learn English).*$", "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/2a/e0/e52ae0b8-e5e0-c163-71f1-3678ca1d0724/mza_4429923520369927705.jpg/300x300bb.jpg"},
+    {"id": "easystories", "lang": "en", "name": "Easy English Stories", "note": "短い物語をゆっくり読む。言葉の説明つき", "rss": "https://anchor.fm/s/1012dca38/podcast/rss", "limit": 60, "minDuration": 300, "trim": " \\| .*$", "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/ff/4a/9bff4a54-8a26-bf50-5f12-5766da923919/mza_8319172341598489893.jpg/300x300bb.jpg"},
+    {"id": "bbc6", "lang": "en", "name": "6 Minute English", "note": "BBCの6分番組。2人で話す", "rss": "https://podcasts.files.bbci.co.uk/p02pc9tn.rss", "limit": 60, "minDuration": 200, "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/98/35/ba9835eb-1ef3-60e4-bf05-3d141b8d1c7a/mza_3844641997714022659.jpg/300x300bb.jpg"}
   ]
 }

@@ -7,19 +7,23 @@ const save = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } cat
 
 const shows = window.RADIO_DATA.shows;
 const all = shows.flatMap((s) => s.episodes.map((e) => ({ ...e, show: s })));
-const prefs = { show: "kensuu", min: 60, last: "", ...load("radio:prefs", {}) };
-if (prefs.show !== "all" && !shows.some((s) => s.id === prefs.show)) prefs.show = "all";
+const prefs = { lang: "ja", show: "all", min: 60, last: "", ...load("radio:prefs", {}) };
+prefs.speed = { ja: 1, en: 1, ...prefs.speed }; // 速さは、日本語と英語で別々におぼえる
+if (prefs.show !== "all" && !shows.some((s) => s.id === prefs.show && s.lang === prefs.lang)) prefs.show = "all";
 const pos = load("radio:pos", {});     // 回ごとの「どこまで聞いたか」（秒）
 const heard = new Set(load("radio:heard", []));
 
-const TIMERS = [30, 60, 90, 0];        // 分。0 は止めない
+const TO_END = -1;                     // この回が終わったら止める
+const TIMERS = [15, 30, 60, 90, TO_END, 0]; // 分。0 は止めない
+const SPEEDS = [0.75, 1, 1.25, 1.5, 1.75, 2];
 const FADE = 60;                       // 最後の60秒で、音を少しずつ小さくする
-let shown = 15;
+let shown = 12;
 let current = null;
 let loadedId = "";
 let endAt = 0;                         // 止める時刻。0 は止めない
 let errors = 0;
 let lastSave = 0;
+let seeking = false;
 
 function clock(sec) {
   sec = Math.max(0, Math.floor(sec || 0));
@@ -28,73 +32,115 @@ function clock(sec) {
 }
 
 function episodes() {
-  return all.filter((e) => prefs.show === "all" || e.show.id === prefs.show).sort((a, b) => b.date.localeCompare(a.date));
+  return all.filter((e) => e.show.lang === prefs.lang && (prefs.show === "all" || e.show.id === prefs.show)).sort((a, b) => b.date.localeCompare(a.date));
 }
 // まだ聞いていない、いちばん新しい回。全部聞いていたら、いちばん新しい回
 const pick = (list) => list.find((e) => !heard.has(e.id) && e !== current) ?? list.find((e) => e !== current) ?? list[0];
 
-function chips(box, items, selected, onPick) {
-  box.replaceChildren(...items.map(([value, label]) => {
-    const b = document.createElement("button");
-    b.textContent = label;
-    b.setAttribute("aria-pressed", String(value === selected));
+const el = (tag, props = {}, ...children) => {
+  const node = Object.assign(document.createElement(tag), props);
+  node.append(...children);
+  return node;
+};
+// 1つだけ選ぶボタンの組。矢印キーでも選べる
+function choices(box, items, selected, onPick) {
+  const hadFocus = box.contains(document.activeElement);
+  const nodes = items.map(([value, ...content]) => {
+    const b = el("button", { type: "button", tabIndex: value === selected ? 0 : -1 }, ...content);
+    b.setAttribute("role", "radio");
+    b.setAttribute("aria-checked", String(value === selected));
     b.addEventListener("click", () => onPick(value));
     return b;
-  }));
+  });
+  box.replaceChildren(...nodes);
+  box.onkeydown = (ev) => {
+    const step = { ArrowRight: 1, ArrowDown: 1, ArrowLeft: -1, ArrowUp: -1 }[ev.key];
+    if (!step) return;
+    ev.preventDefault();
+    const at = items.findIndex(([v]) => v === selected);
+    onPick(items[(at + step + items.length) % items.length][0]);
+  };
+  if (hadFocus) nodes.find((n) => n.tabIndex === 0)?.focus();
 }
 
+const hhmm = (t) => new Date(t).toLocaleTimeString("ja-JP", { hour: "numeric", minute: "2-digit" });
 function renderTimers() {
-  chips($("timers"), TIMERS.map((m) => [m, m ? `${m}分` : "止めない"]), prefs.min, (m) => {
+  choices($("timers"), TIMERS.map((m) => {
+    const [big, small] = m > 0 ? [`${m}分`, `${hhmm(Date.now() + m * 60e3)}まで`] : m === TO_END ? ["この回", "終わったら止まる"] : ["オフ", "ずっと流す"];
+    return [m, el("b", { textContent: big }), el("span", { textContent: small })];
+  }), prefs.min, (m) => {
     prefs.min = m;
     save("radio:prefs", prefs);
-    if (!audio.paused) startTimer();
+    startTimer();
+    if (audio.paused) endAt = 0;
     renderTimers();
     renderStatus();
   });
 }
 function startTimer() {
-  endAt = prefs.min ? Date.now() + prefs.min * 60e3 : 0;
+  endAt = prefs.min > 0 ? Date.now() + prefs.min * 60e3 : 0;
   audio.volume = 1;
 }
+function renderStatus() {
+  const m = prefs.min;
+  const left = endAt ? Math.max(0, (endAt - Date.now()) / 1000) : 0;
+  $("timerOut").textContent = m === TO_END ? "この回の終わりで止まる" : !m ? "止まりません"
+    : left && !audio.paused ? `あと ${clock(left)}` : `流してから${m}分で止まる`;
+  $("timerBar").parentElement.hidden = m <= 0;
+  $("timerBar").style.transform = `scaleX(${left && m > 0 ? left / (m * 60) : 1})`;
+}
 
-function renderShows() {
-  chips($("shows"), [["all", "ぜんぶ"], ...shows.map((s) => [s.id, s.name])], prefs.show, (id) => {
-    prefs.show = id;
-    shown = 15;
+function applySpeed() {
+  const v = prefs.speed[current.show.lang];
+  audio.defaultPlaybackRate = v; // 次の回を読みこんでも、速さがもどらないように
+  audio.playbackRate = v;
+  $("speedOut").textContent = `${current.show.lang === "en" ? "英語" : "日本語"}は ${v}倍`;
+  choices($("speeds"), SPEEDS.map((x) => [x, `${x}×`]), v, (x) => {
+    prefs.speed[current.show.lang] = x;
     save("radio:prefs", prefs);
-    if (audio.paused) setCurrent(pick(episodes()));
-    renderShows();
-    renderList();
+    applySpeed();
   });
-  const s = shows.find((x) => x.id === prefs.show);
-  $("showNote").replaceChildren();
-  if (!s) return;
-  $("showNote").append(`${s.by}さん：${s.note} `);
-  if (/^https?:/.test(s.link)) {
-    const a = Object.assign(document.createElement("a"), { href: s.link, target: "_blank", rel: "noopener noreferrer", textContent: "番組のページ" });
-    $("showNote").append(a);
-  }
+}
+
+function pickLibrary(change) {
+  Object.assign(prefs, change);
+  shown = 12;
+  save("radio:prefs", prefs);
+  if (audio.paused) setCurrent(pick(episodes()));
+  renderShows();
+  renderList();
+}
+function renderShows() {
+  choices($("langs"), [["ja", "日本語"], ["en", "やさしい英語"]], prefs.lang, (lang) => pickLibrary({ lang, show: "all" }));
+  // 選んでいる番組をもう一度押すと、ぜんぶの番組にもどる
+  choices($("shows"), shows.filter((s) => s.lang === prefs.lang).map((s) => [s.id,
+    el("img", { src: s.art, alt: "", width: 52, height: 52, loading: "lazy" }),
+    el("div", {}, el("b", { textContent: s.name }), el("span", { textContent: s.note })),
+  ]), prefs.show, (id) => pickLibrary({ show: id === prefs.show ? "all" : id }));
+  if (prefs.show === "all") $("shows").firstChild.tabIndex = 0;
 }
 
 function renderList() {
   const list = episodes();
   $("list").replaceChildren(...list.slice(0, shown).map((e) => {
-    const li = document.createElement("li");
-    li.classList.toggle("current", e === current);
-    li.classList.toggle("heard", heard.has(e.id));
-    const b = document.createElement("button");
-    const title = document.createElement("b");
-    title.textContent = e.title;
-    const meta = document.createElement("span");
     const d = new Date(e.date);
-    meta.textContent = [e.show.name, `${d.getFullYear()}/${d.getMonth() + 1}/${d.getDate()}`, `${Math.round(e.duration / 60)}分`,
-      heard.has(e.id) ? "聞いた" : pos[e.id] > 30 ? `${clock(pos[e.id])}から` : ""].filter(Boolean).join("・");
-    b.append(title, meta);
-    b.addEventListener("click", () => { setCurrent(e); play(); scrollTo({ top: 0, behavior: "smooth" }); });
-    li.append(b);
-    return li;
+    const at = pos[e.id] > 30 ? `${clock(pos[e.id])}から続き` : "";
+    const b = el("button", { type: "button" },
+      el("b", { textContent: e.title }),
+      el("span", { className: "len", textContent: e.duration >= 3600 ? `${Math.floor(e.duration / 3600)}時間${Math.round(e.duration / 60) % 60}分` : `${Math.round(e.duration / 60)}分` }),
+      el("small", { textContent: [e.show.name, `${d.getMonth() + 1}月${d.getDate()}日`, heard.has(e.id) ? "聞いた" : at].filter(Boolean).join("、") }));
+    b.addEventListener("click", () => { setCurrent(e); play(); });
+    return el("li", { className: [e === current && "current", heard.has(e.id) && "heard"].filter(Boolean).join(" ") }, b);
   }));
   $("more").hidden = list.length <= shown;
+}
+
+function showSeek(sec, total) {
+  const p = total ? Math.min(100, (sec / total) * 100) : 0;
+  $("seek").value = p;
+  $("seek").style.setProperty("--p", `${p}%`);
+  $("seek").setAttribute("aria-valuetext", `${clock(sec)}（全体 ${clock(total)}）`);
+  $("cur").textContent = clock(sec);
 }
 
 function setCurrent(e) {
@@ -103,8 +149,11 @@ function setCurrent(e) {
   $("nowShow").textContent = e.show.name;
   $("nowTitle").textContent = e.title;
   $("dur").textContent = clock(e.duration);
-  $("cur").textContent = clock(pos[e.id]);
-  $("seek").value = e.duration ? ((pos[e.id] || 0) / e.duration) * 100 : 0;
+  $("cover").src = $("miniCover").src = e.show.art;
+  $("miniTitle").textContent = e.title;
+  $("message").textContent = "";
+  showSeek(pos[e.id] || 0, e.duration);
+  applySpeed();
   prefs.last = e.id;
   save("radio:prefs", prefs);
   renderList();
@@ -124,14 +173,15 @@ async function play() {
     const from = pos[current.id] || 0;
     if (from > 5) audio.addEventListener("loadedmetadata", () => { audio.currentTime = from; }, { once: true });
   }
+  audio.playbackRate = prefs.speed[current.show.lang];
   if (!endAt || Date.now() >= endAt) startTimer();
   if ("mediaSession" in navigator) {
-    navigator.mediaSession.metadata = new MediaMetadata({ title: current.title, artist: current.show.name, album: "寝る前ラジオ" });
+    navigator.mediaSession.metadata = new MediaMetadata({ title: current.title, artist: current.show.name, album: "寝る前ラジオ", artwork: [{ src: current.show.art, sizes: "300x300" }] });
   }
   try {
     await audio.play();
   } catch (e) {
-    if (e.name === "NotAllowedError") $("status").textContent = "もう一度「流す」を押してください。";
+    if (e.name === "NotAllowedError") $("message").textContent = "もう一度、再生ボタンを押してください。";
   }
 }
 function pause() { savePos(true); audio.pause(); }
@@ -140,17 +190,11 @@ function next() {
   play();
 }
 
-function renderStatus() {
-  if (audio.paused) return;
-  $("status").textContent = endAt ? `あと ${clock((endAt - Date.now()) / 1000)} で止まります` : "ずっと流します";
-}
-
 // 画面が消えている間も、音が流れていれば timeupdate は届く。だから時間の確認はここでする
 function tick() {
   if (audio.paused) return;
   const total = audio.duration || current.duration;
-  $("cur").textContent = clock(audio.currentTime);
-  if (document.activeElement !== $("seek") || !$("seek").matches(":active")) $("seek").value = (audio.currentTime / total) * 100;
+  if (!seeking) showSeek(audio.currentTime, total);
   savePos(false);
   if (endAt) {
     const left = (endAt - Date.now()) / 1000;
@@ -158,7 +202,8 @@ function tick() {
       pause();
       endAt = 0;
       audio.volume = 1;
-      $("status").textContent = "おやすみなさい 🌙";
+      $("message").textContent = "おやすみなさい";
+      renderStatus();
       return;
     }
     audio.volume = Math.min(1, left / FADE);
@@ -167,8 +212,17 @@ function tick() {
 }
 
 audio.addEventListener("timeupdate", tick);
-audio.addEventListener("playing", () => { errors = 0; $("play").textContent = "止める"; renderStatus(); });
-audio.addEventListener("pause", () => { $("play").textContent = "流す"; if (endAt) $("status").textContent = ""; });
+function renderButtons() {
+  for (const id of ["play", "miniPlay"]) {
+    $(id).querySelector("use").setAttribute("href", audio.paused ? "#i-play" : "#i-pause");
+    $(id).setAttribute("aria-label", audio.paused ? "流す" : "止める");
+  }
+}
+audio.addEventListener("play", () => { $("message").textContent = ""; renderButtons(); renderTimers(); renderStatus(); });
+audio.addEventListener("playing", () => { errors = 0; });
+audio.addEventListener("waiting", () => { $("message").textContent = "読みこんでいます"; });
+audio.addEventListener("canplay", () => { if ($("message").textContent === "読みこんでいます") $("message").textContent = ""; });
+audio.addEventListener("pause", () => { renderButtons(); renderStatus(); });
 audio.addEventListener("loadedmetadata", () => { $("dur").textContent = clock(audio.duration); });
 audio.addEventListener("ended", () => {
   heard.add(current.id);
@@ -176,26 +230,50 @@ audio.addEventListener("ended", () => {
   delete pos[current.id];
   loadedId = "";
   save("radio:pos", pos);
-  if (endAt && Date.now() >= endAt) return;
+  if (prefs.min === TO_END || (endAt && Date.now() >= endAt)) {
+    endAt = 0;
+    setCurrent(pick(episodes()));
+    renderButtons();
+    $("message").textContent = "おやすみなさい";
+    return;
+  }
   next();
 });
 audio.addEventListener("error", () => {
   loadedId = "";
   // 1つだめなら次へ。3つ続いたら、通信がおかしいとみて止める
   if (++errors < 3) next();
-  else { errors = 0; $("play").textContent = "流す"; $("status").textContent = "音声を読みこめませんでした。通信を確かめてください。"; }
+  else { errors = 0; audio.pause(); renderButtons(); $("message").textContent = "音声を読みこめませんでした。通信を確かめてください。"; }
 });
 
-$("play").addEventListener("click", () => (audio.paused ? play() : pause()));
+const toggle = () => (audio.paused ? play() : pause());
+$("play").addEventListener("click", toggle);
+$("miniPlay").addEventListener("click", toggle);
+$("miniTitle").addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
 $("back15").addEventListener("click", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
 $("skip").addEventListener("click", next);
-$("seek").addEventListener("change", () => {
-  const to = ($("seek").value / 100) * (audio.duration || current.duration);
-  if (loadedId === current.id) audio.currentTime = to;
-  else { pos[current.id] = Math.floor(to); $("cur").textContent = clock(to); }
+$("seek").addEventListener("input", () => {
+  seeking = true;
+  const total = audio.duration || current.duration;
+  $("seek").style.setProperty("--p", `${$("seek").value}%`);
+  $("cur").textContent = clock(($("seek").value / 100) * total);
 });
-$("more").addEventListener("click", () => { shown += 30; renderList(); });
+$("seek").addEventListener("change", () => {
+  seeking = false;
+  const total = audio.duration || current.duration;
+  const to = ($("seek").value / 100) * total;
+  if (loadedId === current.id && audio.readyState) audio.currentTime = to;
+  pos[current.id] = Math.floor(to);
+  save("radio:pos", pos);
+  showSeek(to, total);
+});
+$("more").addEventListener("click", () => { shown += 24; renderList(); });
 addEventListener("pagehide", () => savePos(true));
+
+// 再生の部分が画面から消えたら、下に小さい再生バーを出す
+new IntersectionObserver(([x]) => { $("mini").hidden = x.isIntersecting; }).observe(document.querySelector(".controls"));
+// タイマーの「何時まで」を、止まっている間も合わせておく
+setInterval(() => { if (document.visibilityState === "visible" && !$("timers").contains(document.activeElement)) renderTimers(); }, 30000);
 
 // ロック画面・イヤホンのボタン
 if ("mediaSession" in navigator) {
@@ -207,8 +285,9 @@ if ("mediaSession" in navigator) {
   on("seekforward", () => { audio.currentTime += 30; });
 }
 
-const last = all.find((e) => e.id === prefs.last);
+const last = all.find((e) => e.id === prefs.last && e.show.lang === prefs.lang);
 setCurrent(last && !heard.has(last.id) ? last : pick(episodes()));
 renderTimers();
+renderStatus();
 renderShows();
 renderList();

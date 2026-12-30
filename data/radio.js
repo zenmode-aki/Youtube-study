@@ -1,301 +1,13 @@
 // npm run radio で自動生成（手で編集しない）
 window.RADIO_DATA = {
- "fetchedAt": "2026-12-30T20:21:05.595Z",
+ "fetchedAt": "2026-12-30T20:30:31.333Z",
  "shows": [
-  {
-   "id": "kensuu",
-   "name": "けんすうスピーク",
-   "by": "けんすう",
-   "note": "AI時代の生き残り方・考え方を長く語る",
-   "link": "https://podcasters.spotify.com/pod/show/34i6gff0ko",
-   "episodes": [
-    {
-     "id": "kensuu:e97ba20f-05b4-40aa-8bd9-d9f60fd55301",
-     "title": "ピザでDJしたい",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/131132341/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-11%2F439041442-44100-2-571d1cce8b1268.mp3",
-     "date": "2026-12-14T08:00:00.000Z",
-     "duration": 3329
-    },
-    {
-     "id": "kensuu:4394bde9-7e0d-4747-8afe-b3f28c07be4d",
-     "title": "ManusさんのCueを使ってみたよ(PR込)",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/131057896/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-10%2F438937668-44100-2-572ff084a54548.mp3",
-     "date": "2026-12-11T08:00:00.000Z",
-     "duration": 4401
-    },
-    {
-     "id": "kensuu:e572252b-9d89-4f99-9748-ce3df91ce384",
-     "title": "AI以前の感覚をどう捨てるか",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/130649456/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-4%2F438366831-44100-2-3cf7c5b4405468.mp3",
-     "date": "2026-12-04T08:00:00.000Z",
-     "duration": 4789
-    },
-    {
-     "id": "kensuu:dea119da-d814-4602-8bb9-bf92c7648c23",
-     "title": "テキストメディアとネットは相性が悪い",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/130564093/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-3%2F438250959-44100-2-7d7ba1d8e819c.mp3",
-     "date": "2026-12-03T08:00:01.000Z",
-     "duration": 5207
-    },
-    {
-     "id": "kensuu:8ee9f593-bc31-4799-9e15-684ead3b8038",
-     "title": "知能の時代から、態度の時代へ",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/129786926/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-20%2F437193306-44100-2-a16f1ccb5f1678.mp3",
-     "date": "2026-11-20T08:00:00.000Z",
-     "duration": 4336
-    },
-    {
-     "id": "kensuu:99c8a022-c53e-493b-a2c1-40c5c7f9f10b",
-     "title": "リハビリ配信",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/129727767/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-19%2F437111951-44100-2-bf46b54915c2f8.mp3",
-     "date": "2026-11-19T08:00:01.000Z",
-     "duration": 3926
-    },
-    {
-     "id": "kensuu:2946a440-cd1c-4755-af4b-7d707621e927",
-     "title": "ドパガキになるのは絶対に避けられない",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/128897943/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-6%2F436027945-44100-2-9ebd9a9bf895f.mp3",
-     "date": "2026-11-06T08:00:00.000Z",
-     "duration": 5279
-    },
-    {
-     "id": "kensuu:1b1d918d-a648-4f8a-a3e7-be896af00eb6",
-     "title": "商人・預言者・指導者・王　リーダー",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/128815779/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-10-5%2F435922929-44100-2-fc1a8a4d2f975.mp3",
-     "date": "2026-11-05T08:00:01.000Z",
-     "duration": 3999
-    },
-    {
-     "id": "kensuu:3e8cd1fa-e14d-4617-9ae2-2efeb654db8b",
-     "title": "AI経由での問い合わせ増えてきた、という人が多い",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/128393720/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-30%2F435386253-44100-2-6fbcab83e672a.mp3",
-     "date": "2026-10-30T08:00:01.000Z",
-     "duration": 3693
-    },
-    {
-     "id": "kensuu:321fd449-fb47-4a1a-a326-5188284651c7",
-     "title": "AIにより無意識に人生をコントロールされる時代に",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/128336547/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-29%2F435308972-44100-2-49be9c03967cd.mp3",
-     "date": "2026-10-29T08:00:00.000Z",
-     "duration": 4595
-    },
-    {
-     "id": "kensuu:e340467c-4343-4c09-b95b-f20862376bf3",
-     "title": "iPhone Duoについて語り尽くす",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/128235162/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-28%2F435183776-44100-2-e97b00b5316e1.mp3",
-     "date": "2026-10-28T08:00:01.000Z",
-     "duration": 3846
-    },
-    {
-     "id": "kensuu:2871d85c-d826-4bef-9ce0-cacac5b0aa9c",
-     "title": "セキュリティ危機時代ですね",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/128151386/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-27%2F435078368-44100-2-55dacedecb20c.mp3",
-     "date": "2026-10-27T08:00:00.000Z",
-     "duration": 5162
-    },
-    {
-     "id": "kensuu:abcc24b6-cc68-4132-a336-89184c2c6849",
-     "title": "「AIを使うとみんな戦略が同じになる」説について",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/127873360/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-22%2F434711504-44100-2-62edb6c743078.mp3",
-     "date": "2026-10-22T08:00:01.000Z",
-     "duration": 4246
-    },
-    {
-     "id": "kensuu:124c5ef0-7966-4d79-9942-4e2a26b9e295",
-     "title": "AI時代に、仕事の発想を丸ごと変えるのが難しい",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/127557772/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-16%2F434283425-44100-2-5893c5525d478.mp3",
-     "date": "2026-10-16T08:00:01.000Z",
-     "duration": 4950
-    },
-    {
-     "id": "kensuu:3e587d49-615f-4412-8748-1d74cba43332",
-     "title": "「決意」の価値はさほど高くない",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/127437278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-14%2F434118223-44100-2-0142508b55ce8.mp3",
-     "date": "2026-10-15T08:00:00.000Z",
-     "duration": 4006
-    },
-    {
-     "id": "kensuu:550f2bab-33be-493a-9e00-0ffd10c8bf13",
-     "title": "誰でも作れる時代にAIで個人サービスを作るとしたら",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/127432891/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-13%2F434112104-44100-2-c388a2565ff9e.mp3",
-     "date": "2026-10-14T08:00:01.000Z",
-     "duration": 4389
-    },
-    {
-     "id": "kensuu:0d943a97-45a4-45d6-bad3-4b76b4bf1d23",
-     "title": "SaaS is Deadには意外にならないんじゃないか？どうなんだ？！",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/127152854/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-9%2F433746039-44100-2-e25b2653aa60e.mp3",
-     "date": "2026-10-09T08:00:01.000Z",
-     "duration": 4928
-    },
-    {
-     "id": "kensuu:8d04ff3b-2220-4882-b9c0-1046414f65c5",
-     "title": "産業革命の時には一度、手作業のニーズが増えた",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/127064808/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-8%2F433637450-44100-2-161423615e21b.mp3",
-     "date": "2026-10-08T08:00:00.000Z",
-     "duration": 3870
-    },
-    {
-     "id": "kensuu:401c74c2-caad-4d5c-8468-8a6cc67fd3f5",
-     "title": "嫌われることを過剰に怖がる本能",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/126906938/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-6%2F433438062-44100-2-958c041ca252a.mp3",
-     "date": "2026-10-06T08:00:00.000Z",
-     "duration": 2180
-    },
-    {
-     "id": "kensuu:9c8c3923-42f6-44be-9f0a-96ded7c7234e",
-     "title": "使ってみたから、作ってみたの時代",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/126607647/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-1%2F433058516-44100-2-361dd5d796731.mp3",
-     "date": "2026-10-01T08:00:01.000Z",
-     "duration": 3626
-    },
-    {
-     "id": "kensuu:c3cb7d83-6ad0-436f-aeda-9e0cc27d90ad",
-     "title": "パーソナルなAIの時代",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/126524645/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-30%2F432950716-44100-2-e9d0fe59f5948.mp3",
-     "date": "2026-09-30T08:00:01.000Z",
-     "duration": 3913
-    },
-    {
-     "id": "kensuu:dd676b68-e852-42b2-85c8-b0130e7f4a05",
-     "title": "AIで何を自動化しているのか雑談など",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/126272401/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-25%2F432619267-44100-2-da1d6180f579e.mp3",
-     "date": "2026-09-29T08:00:00.000Z",
-     "duration": 4627
-    },
-    {
-     "id": "kensuu:b57d8354-3841-4c49-9c31-a1f8d104d87c",
-     "title": "AIがどれほど市場のお金を取っていくのか",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/126267031/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-24%2F432611792-44100-2-8a53717fea71e.mp3",
-     "date": "2026-09-28T08:00:00.000Z",
-     "duration": 3635
-    },
-    {
-     "id": "kensuu:fd2bceed-eb27-4132-bd54-194ca09f09ef",
-     "title": "人を信じる力も鍛えないと衰える",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/126266984/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-24%2F432611721-44100-2-b3396dd518286.mp3",
-     "date": "2026-09-25T08:00:00.000Z",
-     "duration": 2988
-    },
-    {
-     "id": "kensuu:a28a140f-782d-4279-b4a2-40258584e3c7",
-     "title": "脳を焼かれないように気をつけろ！",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/125806183/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-16%2F431989389-44100-2-e2f701ef53fe5.mp3",
-     "date": "2026-09-16T08:00:00.000Z",
-     "duration": 2246
-    },
-    {
-     "id": "kensuu:285d751c-e7e0-46aa-9024-2831438ee5c4",
-     "title": "自由意志なんて本当にあるのかどうか",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/125753694/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-15%2F431916051-44100-2-90655dad9dc38.mp3",
-     "date": "2026-09-15T08:00:01.000Z",
-     "duration": 3461
-    },
-    {
-     "id": "kensuu:9e5d7413-437e-46ac-8539-f7af640b71ce",
-     "title": "老害にはならない方がいいのか？",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/125568816/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-11%2F431664017-44100-2-f247137cfae5d.mp3",
-     "date": "2026-09-14T08:00:00.000Z",
-     "duration": 3727
-    },
-    {
-     "id": "kensuu:484ae3b3-e05c-4de3-b572-01df032a0599",
-     "title": "FIREで狂う人が多い理由",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/125568749/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-11%2F431663917-44100-2-e75986e6f3639.mp3",
-     "date": "2026-09-11T08:00:00.000Z",
-     "duration": 4453
-    },
-    {
-     "id": "kensuu:63d0123a-6a9c-4ab0-a66c-a78e3b48843d",
-     "title": "偏りのあるサイコロを振り続けると偏った結果が出る",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/125432218/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-9%2F431486680-44100-2-677f8a85ae8d7.mp3",
-     "date": "2026-09-09T08:00:01.000Z",
-     "duration": 4013
-    },
-    {
-     "id": "kensuu:40a164a4-d78a-499e-8f9b-b88fb8bb8fbb",
-     "title": "AIは手足ではなくて、あなたが手足なのだ",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/125180862/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-4%2F431152203-44100-2-5e17fe7b89f23.mp3",
-     "date": "2026-09-04T08:00:01.000Z",
-     "duration": 5014
-    },
-    {
-     "id": "kensuu:366a6db2-6f12-4054-9ea0-2d2f909142b2",
-     "title": "ビルゲイツさんのAIへの警告について",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/124845321/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-28%2F430694600-44100-2-1b633f9c03194.mp3",
-     "date": "2026-08-31T08:00:00.000Z",
-     "duration": 4174
-    },
-    {
-     "id": "kensuu:e486f830-1a29-43ac-9f2b-ed1ac5f48a5d",
-     "title": "AIで日々のやっていることを可視化したらめちゃ良かった",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/124797664/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-27%2F430628188-44100-2-6244833e291c4.mp3",
-     "date": "2026-08-28T08:00:00.000Z",
-     "duration": 3800
-    },
-    {
-     "id": "kensuu:f2d72887-d956-46c1-bb77-fb7f7f36a985",
-     "title": "神は全知全能なのになんで人に試練を与えるの？",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/124788851/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-27%2F430616313-44100-2-39d81a13a6a55.mp3",
-     "date": "2026-08-27T08:00:00.000Z",
-     "duration": 3817
-    },
-    {
-     "id": "kensuu:ea2de7cb-fdbe-4f20-9699-a2e7f05e7f82",
-     "title": "人生で迷った時は「点が増える方」で考える",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/124685986/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-25%2F430472594-44100-2-1340b71d5fd2b.mp3",
-     "date": "2026-08-25T08:00:00.000Z",
-     "duration": 2941
-    },
-    {
-     "id": "kensuu:167fb8e1-ed0b-4e8a-b573-2ffde0daab0b",
-     "title": "幸福であることに価値を置く人ほど、幸福度が低くて、孤独感も強い",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/122807702/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-14%2F427920878-44100-2-bd6ae017d1f13.mp3",
-     "date": "2026-07-14T08:00:00.000Z",
-     "duration": 4149
-    },
-    {
-     "id": "kensuu:4c4789fc-9bb5-4892-b1ec-ac815620132d",
-     "title": "現在のWebメディアの構造的な弱点",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/122637603/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-10%2F427694404-44100-2-8ff9493328283.mp3",
-     "date": "2026-07-10T08:00:00.000Z",
-     "duration": 5203
-    },
-    {
-     "id": "kensuu:392d9b9c-0753-4dc5-a632-6860f2d7d8f2",
-     "title": "自分がやらねば誰がやる、くらいの感覚を持つと頑張れる",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/122584142/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-9%2F427623207-44100-2-deee140ffa6e4.mp3",
-     "date": "2026-07-09T08:00:01.000Z",
-     "duration": 4806
-    },
-    {
-     "id": "kensuu:8f133b50-84f0-4293-86ba-3b9616770289",
-     "title": "AI後に、民主主義はどれくらい維持できるか問題",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/122328169/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-3%2F427278652-44100-2-fc35c91bc0219.mp3",
-     "date": "2026-07-06T08:00:00.000Z",
-     "duration": 3813
-    },
-    {
-     "id": "kensuu:cac2c89e-7400-40ed-a628-17fb86355ee8",
-     "title": "今までの10倍深く考えられる時代に、何を考えるといいのか",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/122283062/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-2%2F427217733-44100-2-cb1c91bf21acc.mp3",
-     "date": "2026-07-03T08:00:00.000Z",
-     "duration": 4559
-    },
-    {
-     "id": "kensuu:bd616fce-5b5f-4036-9526-c7692ce2b2db",
-     "title": "AI開発を止めるのは不可能だとしてどう惨劇を回避できるんだろ",
-     "url": "https://anchor.fm/s/10a4dac28/podcast/play/122270970/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-2%2F427201445-44100-2-472f23f8908f.mp3",
-     "date": "2026-07-02T08:00:01.000Z",
-     "duration": 3877
-    }
-   ]
-  },
   {
    "id": "creatorsai",
    "name": "クリエイターズAI",
-   "by": "gamaccho",
-   "note": "AIと映像づくりの話（語りはAIの声）",
+   "lang": "ja",
+   "note": "AIと映像づくりの話。語りはAIの声",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e0/6d/f2/e06df20a-b186-8a0d-3215-4e553b6936c5/mza_8479580077261734974.png/300x300bb.jpg",
    "link": "https://listen.style/p/creators-ai",
    "episodes": [
     {
@@ -807,8 +519,9 @@ window.RADIO_DATA = {
   {
    "id": "mimiai",
    "name": "耳で学ぶAI",
-   "by": "矢野哲平",
+   "lang": "ja",
    "note": "AIの新しい話を、やさしくまとめる",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts221/v4/35/c7/46/35c74636-e546-b2de-f7ef-ffaa2636360b/mza_16592543042756427324.jpg/300x300bb.jpg",
    "link": "https://note.com/robothink",
    "episodes": [
     {
@@ -1090,295 +803,1282 @@ window.RADIO_DATA = {
      "url": "https://anchor.fm/s/f01dd6e8/podcast/play/117375803/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-23%2F420629483-44100-2-37deb9ef761ef.m4a",
      "date": "2026-03-24T20:30:00.000Z",
      "duration": 975
+    },
+    {
+     "id": "mimiai:f8ef9f98-2b2b-4ee6-9b8a-b972acf202dd",
+     "title": "AIエージェントによるコールセンターの構築 / Vapi / Twillio",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/117043123/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-17%2F420177160-44100-2-32545608c5a08.m4a",
+     "date": "2026-03-17T20:30:00.000Z",
+     "duration": 843
+    },
+    {
+     "id": "mimiai:03944cbb-9206-4bb1-bbaa-3332ee32ca06",
+     "title": "#112 GPT-5.4が登場。何が変わった？GeminiやClaudeとの比較",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/116663102/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-10%2F8f8329b6-f8bf-801e-aced-357cc1d61853.mp3",
+     "date": "2026-03-10T20:30:00.000Z",
+     "duration": 1833
+    },
+    {
+     "id": "mimiai:3d9fbe90-b969-4cea-8132-05972f8fdae9",
+     "title": "#111 Claudeの魅力を語る回。Claude Code / Claude Cowork",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/116256194/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-2%2F841f8e91-860a-444f-7a89-c129c0c51bc0.mp3",
+     "date": "2026-03-03T20:30:00.000Z",
+     "duration": 1245
+    },
+    {
+     "id": "mimiai:fa0e6cb8-3079-4890-bec2-22c77f150b31",
+     "title": "【AIモデル比較】Gemini 3.1 Pro vs Claude Sonnet 4.6 vs GPT-5.2",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/115939959/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-23%2Fd1031cc8-5589-f80f-617b-6b2cbe1b9106.mp3",
+     "date": "2026-02-24T20:30:00.000Z",
+     "duration": 1054
+    },
+    {
+     "id": "mimiai:63b796cd-52f0-4258-bc1e-3c635521607e",
+     "title": "#109 AIエージェントでチームを作るという視点",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/115652862/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-17%2F07bac584-45b8-88af-450e-473c2d18398f.mp3",
+     "date": "2026-02-17T21:32:07.000Z",
+     "duration": 1274
+    },
+    {
+     "id": "mimiai:eb94d6c6-859d-4347-b081-a527af8c751c",
+     "title": "#108 OpenAIがリリースしたCodex appってなにですか？",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/115279278/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-10%2F45cb616f-51b3-54fc-7b1f-972734a5f664.mp3",
+     "date": "2026-02-10T20:30:00.000Z",
+     "duration": 1417
+    },
+    {
+     "id": "mimiai:4c102dfb-1e3f-4022-a4b7-915246723da1",
+     "title": "#107 🤖2026年、AIの自動化に着手する",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/114954872/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-3%2Fc1c8e1b1-ae5f-cc3a-f994-a03394a89c39.mp3",
+     "date": "2026-02-03T20:30:00.000Z",
+     "duration": 1148
+    },
+    {
+     "id": "mimiai:2b7e9c2c-6b68-4211-a70b-a666e88c21ec",
+     "title": "#106 🌊スペック駆動開発でバイブコーディングの壁を超える",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/114612388/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-27%2Fa3c004a1-32c6-0225-4ca1-de3d8f283c1f.mp3",
+     "date": "2026-01-27T20:30:00.000Z",
+     "duration": 1552
+    },
+    {
+     "id": "mimiai:2f9b2237-53fd-40c4-9830-32488b009336",
+     "title": "#105 Claude Coworkってなにですか？Claudeについて深掘りする",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/114262127/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-20%2F41a3661f-29ae-b1eb-849c-f40668b46d75.mp3",
+     "date": "2026-01-20T20:30:00.000Z",
+     "duration": 1467
+    },
+    {
+     "id": "mimiai:dd4e71fd-4a27-4b22-bd44-0ad3b61071ee",
+     "title": "#104 AIに大事なことは2回伝える",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/113913855/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-13%2F0d7fc2ef-277e-f1e7-4eaa-134d09716f8d.mp3",
+     "date": "2026-01-13T20:30:00.000Z",
+     "duration": 910
+    },
+    {
+     "id": "mimiai:555b3ff4-6829-4987-a5c1-fbba0ac26c5f",
+     "title": "#103 🎍2026年におすすめしたいAIスキル",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/113509669/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-5%2F400c1e25-eaec-b5c5-c1c4-cdb60ac8ebb4.mp3",
+     "date": "2026-01-06T20:30:00.000Z",
+     "duration": 1506
+    },
+    {
+     "id": "mimiai:77b580a3-bf07-4ab2-85c7-7a1ac165c047",
+     "title": "#102 📅2025年の振り返りとベストAIツール",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/113009882/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-23%2Faac90d31-64f7-bbd9-70f6-402a559d3c93.mp3",
+     "date": "2025-12-23T20:30:00.000Z",
+     "duration": 1563
+    },
+    {
+     "id": "mimiai:e174265f-e3ad-41a2-9b2f-b114bcdf7371",
+     "title": "#101 GPT-5.2が公開！GPT-5.2 vs Gemini 3.0 vs Claude Opus 4.5",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/112643435/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-15%2F4b659e05-f64c-7b17-2157-09b6504c121b.mp3",
+     "date": "2025-12-16T20:30:00.000Z",
+     "duration": 1113
+    },
+    {
+     "id": "mimiai:ae317647-8271-4617-9c7d-227ffb11d4bc",
+     "title": "#100 生成AI活用の鍵はAIを使ったプログラミング？始め方と落とし穴",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/112294319/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-8%2Fe08b47c2-fbe4-86f7-0c99-d5a46f6ac03c.mp3",
+     "date": "2025-12-09T20:30:00.000Z",
+     "duration": 1229
+    },
+    {
+     "id": "mimiai:613bc54b-e438-4a40-b2ca-c56404ab58b0",
+     "title": "#99 画像生成AIはどちらが良いのか？ChatGPT vs Gemini(Nano banana pro)",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/112004465/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-2%2F22803b64-3650-f40a-b867-bf13080dbac6.mp3",
+     "date": "2025-12-02T20:30:00.000Z",
+     "duration": 1133
+    },
+    {
+     "id": "mimiai:0a95a04f-e0a9-4d0f-8268-869d65a047d0",
+     "title": "#98 【AI比較】Gemini 3 vs GPT-5.1 vs Claude 4.5 Sonnet",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/111668292/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-25%2F212caf58-f3e1-330d-5757-067969b43940.mp3",
+     "date": "2025-11-25T20:30:00.000Z",
+     "duration": 1167
+    },
+    {
+     "id": "mimiai:a784fefd-84ff-4aeb-a096-e5ce318d821e",
+     "title": "#97 【AI自動化】Google workspace Flowsってなにですか？できること、できないこと",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/111285629/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-17%2Fadbfda3a-cb44-11ac-ce18-ce29a98d3687.mp3",
+     "date": "2025-11-18T20:30:00.000Z",
+     "duration": 959
+    },
+    {
+     "id": "mimiai:1765af83-0137-4972-a7f0-09c493715523",
+     "title": "#96 Gemini Canvasでスライド作成が可能に。色々と実験してみた",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/110997798/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-11%2Fcf9b1345-37db-b977-9e77-b72cbf5920de.mp3",
+     "date": "2025-11-11T20:30:00.000Z",
+     "duration": 1224
+    },
+    {
+     "id": "mimiai:fbe99535-9c59-45ec-87bf-be73082d98a7",
+     "title": "#95 Google AI Studioにバイブコーディング機能が追加。ところでバイブコーディングってなにですか？",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/110658654/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-4%2Fc29e77dd-8b99-1968-dfac-6803191a4f1d.mp3",
+     "date": "2025-11-04T20:30:00.000Z",
+     "duration": 1308
+    },
+    {
+     "id": "mimiai:e4e07b12-dc64-420a-8555-8c3525182e34",
+     "title": "#94 AIブラウザってなにですか？OpenAIからAtlasがリリース",
+     "url": "https://anchor.fm/s/f01dd6e8/podcast/play/110299725/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-27%2F1cb7a52f-615b-ec96-16a9-fb011082bd32.mp3",
+     "date": "2025-10-28T20:30:00.000Z",
+     "duration": 1144
     }
    ]
   },
   {
-   "id": "awoahiru",
-   "name": "AIで、なんとかなるラジヲ。",
-   "by": "アヲアヒル",
-   "note": "AIで仕事と創作をためす途中の声",
-   "link": "https://link3.to/awoahiru",
+   "id": "storysteps",
+   "name": "Story Steps",
+   "lang": "en",
+   "note": "名作をとてもやさしい英語で（A2）",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/e5/2a/e0/e52ae0b8-e5e0-c163-71f1-3678ca1d0724/mza_4429923520369927705.jpg/300x300bb.jpg",
+   "link": "https://podcasters.spotify.com/pod/show/storysteps5",
    "episodes": [
     {
-     "id": "awoahiru:32c1c72e-cb28-4f37-b504-f73d35495c6e",
-     "title": "2026年、AIはどう変わった？ あと、来年のアヲアヒルの話。",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/132320944/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-27%2Fa87096a8-53f3-cb53-b6d1-cbade5b9b58c.mp3",
-     "date": "2026-12-27T10:30:00.000Z",
-     "duration": 1216
+     "id": "storysteps:8217542e-1a56-46f4-b0c0-2e8386b3af35",
+     "title": "Pinocchio",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/131941475/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-21%2F2038f3fc-5b6d-a145-8706-60cbc7d1ff6c.mp3",
+     "date": "2026-12-21T21:38:51.000Z",
+     "duration": 8353
     },
     {
-     "id": "awoahiru:0738474a-153a-46d4-ab53-57aaf973bd8b",
-     "title": "AIに勧められた映画を30本観てみた話。",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/130835361/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F7f0eb00f-9ef0-b38b-78fa-1b41024631a9.mp3",
-     "date": "2026-12-07T10:30:00.000Z",
-     "duration": 1251
+     "id": "storysteps:738045e9-2834-446d-aedc-a300e2f441f8",
+     "title": "Pride and Prejudice",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/131310265/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-13%2F2a56ca37-ca29-3ddb-cfe2-2075eddedff8.mp3",
+     "date": "2026-12-13T21:49:53.000Z",
+     "duration": 9362
     },
     {
-     "id": "awoahiru:217f0f36-2b6b-4955-99ba-d3629135c0d6",
-     "title": "この感情には、名前があった。という話",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/126228796/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-24%2Fce1d7a7d-9bb5-7b31-b608-6ef74d9aa3f7.mp3",
-     "date": "2026-09-24T10:30:00.000Z",
-     "duration": 1017
+     "id": "storysteps:cc84ea20-f451-4123-9739-762c2818dd00",
+     "title": "The Odyssey",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/130785279/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Feb9491ed-261c-fdc0-ece4-152837d6ba8b.mp3",
+     "date": "2026-12-06T13:06:32.000Z",
+     "duration": 10610
     },
     {
-     "id": "awoahiru:56659105-4a93-4a1a-b168-45b2d6d14c12",
-     "title": "AIを使いこなすって、こういうことなのかもしれない",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/125137064/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2F804d8dcc-acf9-125b-6979-27ed2af627a0.mp3",
-     "date": "2026-09-03T10:30:01.000Z",
-     "duration": 730
+     "id": "storysteps:87e8516d-08ea-42b2-b3da-5a2d14b69346",
+     "title": "Heidi",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/130331213/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fe0bae613-1d47-105f-4152-19e39bc7f6e9.mp3",
+     "date": "2026-11-29T21:49:49.000Z",
+     "duration": 6395
     },
     {
-     "id": "awoahiru:c79270b9-5079-4c26-a695-5cde0712893b",
-     "title": "自信って、何かひとつ続けるだけでもつくのかもしれない",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/125077253/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-2%2F05c48749-2ffe-602a-99ec-37579aef7268.mp3",
-     "date": "2026-09-02T10:30:00.000Z",
-     "duration": 687
+     "id": "storysteps:765be7b3-737f-4bf4-9f29-819b11dc4a63",
+     "title": "A Christmas Carol",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/129003066/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2Fd83e6943-36e9-4e3f-ccc6-34233764ecb9.mp3",
+     "date": "2026-11-07T17:12:50.000Z",
+     "duration": 8886
     },
     {
-     "id": "awoahiru:5e8ffc0c-130f-4fcf-be98-01f4c744c8ab",
-     "title": "音声配信を始めて5年、フリーランスになって4年。今思うこと",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/125025022/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-1%2Fd3792b26-2197-a4a4-4a00-01b2912c5781.mp3",
-     "date": "2026-09-01T10:30:01.000Z",
-     "duration": 776
+     "id": "storysteps:c2058589-efb0-40c8-9f91-87db32f69b6f",
+     "title": "The Jungle Book",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/128006827/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-7%2F312adbad-6ee0-ef90-aabd-0ebd7b9b30e3.mp3",
+     "date": "2026-10-30T10:52:08.000Z",
+     "duration": 5532
     },
     {
-     "id": "awoahiru:f5dcd7c7-8b6c-4f1a-908f-5c3c82a14f1b",
-     "title": "久しぶりなので、最近のことをいろいろ話します",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/124220225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-14%2Ff29d0066-7604-8cce-841e-d89731e47e3c.mp3",
-     "date": "2026-08-14T14:10:39.000Z",
-     "duration": 691
+     "id": "storysteps:7fea5432-5048-4864-ad7d-b487aa5c1f9b",
+     "title": "Peter Pan",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/128004702/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-9-24%2F1cdac67f-cdee-5f4c-fd31-4b84c9bcb4ae.mp3",
+     "date": "2026-10-24T14:16:34.000Z",
+     "duration": 4288
     },
     {
-     "id": "awoahiru:3d2d9827-bcb1-41ab-b48b-20a834141421",
-     "title": "AI動画、もう「プロンプトを書く」時代じゃないのかもしれない",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/123897526/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-7%2Ffa934a33-ec69-dadb-d866-d51920651c99.mp3",
-     "date": "2026-08-07T10:30:00.000Z",
-     "duration": 700
+     "id": "storysteps:7e2a0815-67ce-4235-b916-50ac233f477b",
+     "title": "Alice in Wonderland",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125166957/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2F2f1ff2b4-0dca-496f-04b1-b07f67a6df3d.mp3",
+     "date": "2026-09-03T18:48:41.000Z",
+     "duration": 4124
     },
     {
-     "id": "awoahiru:585c46e9-b92f-41c9-82b1-358886b5f403",
-     "title": "人生は変わってない。でも幸せになれた。",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/123846412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-6%2Fb1f12cc0-cbb7-70a1-7c7c-c1aead1743f0.mp3",
-     "date": "2026-08-06T10:30:00.000Z",
-     "duration": 706
+     "id": "storysteps:ab284e97-33f9-46bd-9443-b5636e2a4b35",
+     "title": "Robinson Crusoe",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125166836/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2F69cc8d51-2e71-b608-1a0c-4f49165d556f.mp3",
+     "date": "2026-09-03T18:43:00.000Z",
+     "duration": 5040
     },
     {
-     "id": "awoahiru:0266352c-5102-42b1-84ad-3c6bf1b19d64",
-     "title": "AIがきっかけで、親子の人生が動き出した",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/123604511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-1%2Fe02d64cc-5431-5add-023b-c0e24b56ef2c.mp3",
-     "date": "2026-08-02T10:30:00.000Z",
-     "duration": 664
+     "id": "storysteps:efa70446-e73d-40b8-836e-52882b8594d5",
+     "title": "Peter Pan – Ch. 08: Will Wendy Leave Neverland? (Final)",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125166798/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2Fe71340b1-c9dc-7215-825e-8ba28280b7a3.mp3",
+     "date": "2026-09-03T18:40:37.000Z",
+     "duration": 576
     },
     {
-     "id": "awoahiru:ab664403-2413-4fce-9c32-ef40c1b6daac",
-     "title": "AIと話していたら、すでにあった幸せに気づいた",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/123463722/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-29%2F3f8b0ace-8d9a-ee10-5097-6a4727845a79.mp3",
-     "date": "2026-07-29T10:30:00.000Z",
-     "duration": 553
+     "id": "storysteps:ba45ea5d-566a-48e6-978e-515481b354a2",
+     "title": "Peter Pan – Ch. 07: The Final Fight with Captain Hook",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125166769/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2Fe280af93-68fc-6705-01fe-e3b16b10a257.mp3",
+     "date": "2026-09-03T18:40:07.000Z",
+     "duration": 555
     },
     {
-     "id": "awoahiru:8b841e11-b670-4b6e-9718-91d3abef4ffd",
-     "title": "AIで14万人削減。でも「雇用崩壊は起きない」って、どっちなの？",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/123305083/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-25%2F459f0784-1886-4df2-0e8c-d98b275361f5.mp3",
-     "date": "2026-07-25T11:08:00.000Z",
-     "duration": 559
+     "id": "storysteps:db24890d-5dfd-4c8d-b7dd-9e477500a5d2",
+     "title": "Peter Pan – Ch. 06: The Pirates Attack",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125166683/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2F10d18fb3-289b-8fec-1057-99e1c42937f4.mp3",
+     "date": "2026-09-03T18:37:59.000Z",
+     "duration": 572
     },
     {
-     "id": "awoahiru:92d22867-3cfc-4af8-a582-e159c2593c27",
-     "title": "AIが便利すぎて、ちょっと怖い",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/123165412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-22%2Feb6c995b-8f29-27f0-165e-b67d19364749.mp3",
-     "date": "2026-07-22T11:19:25.000Z",
-     "duration": 536
+     "id": "storysteps:f0017b57-1fba-40df-9999-a0f58897d432",
+     "title": "Peter Pan – Ch. 05: Captain Hook's Evil Plan",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125166380/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2F5de94e71-959f-23a9-6084-5d5558f90e59.mp3",
+     "date": "2026-09-03T18:37:24.000Z",
+     "duration": 506
     },
     {
-     "id": "awoahiru:33a86e6c-d194-4762-9acf-c8a3a63a61bf",
-     "title": "AIと話していたら、自分でも知らなかった自分が見えてきた",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/123074027/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-20%2F63f255c4-b9b8-703e-7f7d-59048c86d759.mp3",
-     "date": "2026-07-20T11:00:01.000Z",
-     "duration": 597
+     "id": "storysteps:43351c10-0ab6-47ab-8183-e99c95f224f7",
+     "title": "Peter Pan – Ch. 04: A Secret Home Under the Ground",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125166268/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2F77790ee9-461c-5cee-4cc1-81a0b4b21181.mp3",
+     "date": "2026-09-03T18:29:34.000Z",
+     "duration": 465
     },
     {
-     "id": "awoahiru:ef559ba6-4894-44c6-9a3b-f1941f14e2ef",
-     "title": "録音するだけ。AIでPodcast配信がほぼ自動化できた",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/123010925/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-18%2F2d6d25d9-ba42-5505-2cb5-e099da5712e1.m4a",
-     "date": "2026-07-19T11:00:01.000Z",
-     "duration": 630
+     "id": "storysteps:102bec0e-2d3b-45b6-8211-d6d0e200c0ef",
+     "title": "Peter Pan – Ch. 03: Flying to Neverland",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125166036/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2Fcc6df5bb-2f51-a55b-0924-ce3c2babdb9d.mp3",
+     "date": "2026-09-03T18:26:50.000Z",
+     "duration": 515
     },
     {
-     "id": "awoahiru:86d7d9c3-6adb-425b-abf1-0943ccebd8ba",
-     "title": "フリーランス4年目、AIと一緒に人生を再設計することにした",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/122964605/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-17%2F1f6c08a6-3e08-e67e-46b4-711247c689aa.m4a",
-     "date": "2026-07-18T11:53:17.000Z",
-     "duration": 619
+     "id": "storysteps:81e39e5f-ca73-44ef-a0af-b63939007de4",
+     "title": "Peter Pan – Ch. 02: The Boy Who Lost His Shadow",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125165999/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2F11db60c6-0c13-a14f-8f59-04466e4d8648.mp3",
+     "date": "2026-09-03T18:22:41.000Z",
+     "duration": 541
     },
     {
-     "id": "awoahiru:d1c37a63-e0d9-4f34-bff8-1deb92655221",
-     "title": "ありがとうございました",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/122271935/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-6-2%2F2b75335f-2160-17ff-0c42-d705f4a2beaf.mp3",
-     "date": "2026-07-02T00:53:06.000Z",
+     "id": "storysteps:30dd577e-6095-40ad-8eb8-f6170d0198b2",
+     "title": "Peter Pan – Ch. 01: A Strange Boy at the Window",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125165875/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-8-3%2Ff3e5a972-e4dc-c037-b525-e30de7185353.mp3",
+     "date": "2026-09-03T18:21:51.000Z",
+     "duration": 542
+    },
+    {
+     "id": "storysteps:7540c42e-ad58-4def-9c99-8a1057878947",
+     "title": "The Secret Garden",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/125007557/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-7-31%2Ff022cd2d-2b52-0fb1-6c1d-27085b06c5b7.mp3",
+     "date": "2026-08-31T21:08:21.000Z",
+     "duration": 5139
+    },
+    {
+     "id": "storysteps:19741690-a1a6-46a0-aff0-c3066a80e3b0",
+     "title": "Robinson Crusoe – Epilogue: Home After 28 Years (Final)",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/117923833/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-3%2F3753736b-38a8-cb45-b9da-651d2b9caded.mp3",
+     "date": "2026-04-17T14:43:00.000Z",
+     "duration": 442
+    },
+    {
+     "id": "storysteps:56075acc-52f1-4890-9761-ac6e2d34f661",
+     "title": "Robinson Crusoe – Ch. 10: A Ship After 28 Years",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/117923795/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-3%2F47dd61d7-2bec-a8c6-c524-d35b90e2287c.mp3",
+     "date": "2026-04-14T14:42:00.000Z",
+     "duration": 467
+    },
+    {
+     "id": "storysteps:5c740e8b-7da0-4f49-b8e2-503caa5c0ee6",
+     "title": "Robinson Crusoe – Ch. 09: He Saves a Life and Finds a Friend",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/117923749/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-3%2Fef36404e-ac81-1cab-6828-a3a642078b22.mp3",
+     "date": "2026-04-10T14:40:00.000Z",
+     "duration": 507
+    },
+    {
+     "id": "storysteps:51ad249c-bd69-4f2d-9f63-700b3584eae3",
+     "title": "Robinson Crusoe – Ch. 08: A Footprint in the Sand",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/117923696/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-3%2F3bf86f07-f19d-a684-e624-a12120ee09ab.mp3",
+     "date": "2026-04-07T14:38:00.000Z",
+     "duration": 432
+    },
+    {
+     "id": "storysteps:5da17d09-e1a5-476b-a685-8f84dd3c8b41",
+     "title": "Robinson Crusoe – Ch. 07: Alone for Years, Then He Sees It",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/117923608/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-3%2F3492a6a8-36cf-c7da-95fd-d8738e37b487.mp3",
+     "date": "2026-04-03T19:38:16.000Z",
+     "duration": 449
+    },
+    {
+     "id": "storysteps:f3b6fcab-ab06-45a8-9d8d-27f06c7a319b",
+     "title": "Robinson Crusoe – Ch. 06: Bread From a Handful of Seeds",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/116773334/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-11%2Fab152770-a089-5678-1ff5-01a7b5c3ef1c.mp3",
+     "date": "2026-03-11T19:50:37.000Z",
+     "duration": 444
+    },
+    {
+     "id": "storysteps:78ec22df-29a1-48e2-8f19-bfb9e77a7283",
+     "title": "Robinson Crusoe – Ch. 05: Building a Home with His Own Hands",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/116349674/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-2-3%2F5139df17-6c67-cca6-e858-ec0d1d5b1c96.mp3",
+     "date": "2026-03-03T21:56:01.000Z",
+     "duration": 468
+    },
+    {
+     "id": "storysteps:ea64d71e-6bc6-4f10-a1f1-daa83ee3520a",
+     "title": "Robinson Crusoe – Ch. 04: Shipwrecked and Alone",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/115532749/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-15%2F2faae93d-cf19-22c5-e33d-385f5669e78b.mp3",
+     "date": "2026-02-27T16:27:00.000Z",
+     "duration": 458
+    },
+    {
+     "id": "storysteps:f9b1c0d5-dcdc-4e7a-b69b-db53dcbd243c",
+     "title": "Robinson Crusoe – Ch. 03: A New Life in Brazil",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/115532714/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-15%2Fb843c98c-0d76-ca13-283e-2c875673a4c1.mp3",
+     "date": "2026-02-24T16:26:00.000Z",
+     "duration": 473
+    },
+    {
+     "id": "storysteps:8673ef4c-0b67-4c4a-abc0-070b6cd7a48a",
+     "title": "Robinson Crusoe – Ch. 02: Captured by Pirates, Sold as a Slave",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/115532645/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-15%2F660c46a9-b0e8-6f10-0d99-3a349888820e.mp3",
+     "date": "2026-02-20T16:24:00.000Z",
+     "duration": 426
+    },
+    {
+     "id": "storysteps:900e3783-bad9-47cd-9432-c0917d0affb9",
+     "title": "Robinson Crusoe – Ch. 01: He Ran Away to Sea",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/115532556/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-15%2F3bb04c0a-cb26-0756-0528-cac93688fc12.mp3",
+     "date": "2026-02-17T16:20:00.000Z",
+     "duration": 522
+    },
+    {
+     "id": "storysteps:b480ea41-b91b-4bed-800b-7894c6561088",
+     "title": "Alice in Wonderland – Ch. 09: Who Stole the Queen's Tarts? (Final)",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/114106006/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2F320bc19a-8d9d-162c-19f6-c43e0d4a91de.mp3",
+     "date": "2026-01-16T18:42:07.000Z",
+     "duration": 461
+    },
+    {
+     "id": "storysteps:99d2c413-e855-4c19-95e2-b2b68823bfdf",
+     "title": "Alice in Wonderland – Ch. 08: The Turtle Who Cries by the Sea",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/114105970/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2F5d9bc03e-2cb3-5e70-5f90-1fc662c9f59b.mp3",
+     "date": "2026-01-16T18:40:22.000Z",
+     "duration": 455
+    },
+    {
+     "id": "storysteps:3583eaff-a48a-49c5-ac1c-e973d7140604",
+     "title": "Alice in Wonderland – Ch. 07: Off With Their Heads",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/114105908/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2Fada0baac-f67b-b054-67f3-bec45382e27b.mp3",
+     "date": "2026-01-16T18:39:38.000Z",
+     "duration": 437
+    },
+    {
+     "id": "storysteps:607b3ab4-054c-4745-ad60-9e79e286a47f",
+     "title": "Alice in Wonderland – Ch. 06: The Maddest Tea Party Ever",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/114104380/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2F5bcebcdb-58a0-e0da-c7f8-a926e47862df.mp3",
+     "date": "2026-01-16T18:39:25.000Z",
+     "duration": 442
+    },
+    {
+     "id": "storysteps:a037e05e-d591-4a56-b255-9057ecbd24c8",
+     "title": "Alice in Wonderland – Ch. 05: The Cat That Disappears",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/114105804/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2F8940c1fa-779e-70ff-63d7-af752e5a7ccc.mp3",
+     "date": "2026-01-16T18:36:24.000Z",
+     "duration": 556
+    },
+    {
+     "id": "storysteps:fa523dcb-df39-4648-b694-8aa5ce045bcf",
+     "title": "Alice in Wonderland – Ch. 04: The Caterpillar's Strange Advice",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/114105774/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2Fa3d6138c-a758-b820-761d-30d39d5e49ff.mp3",
+     "date": "2026-01-16T18:35:40.000Z",
+     "duration": 440
+    },
+    {
+     "id": "storysteps:8bdf3525-7e97-4228-b4e5-aef3fa60a816",
+     "title": "Alice in Wonderland – Ch. 03: Too Big for the House",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/114105662/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-16%2F1a1fe279-7e28-c7ed-7414-ee0351828a0a.mp3",
+     "date": "2026-01-16T18:34:51.000Z",
+     "duration": 452
+    },
+    {
+     "id": "storysteps:18c024d4-a152-49bb-abf9-c15138662273",
+     "title": "Alice in Wonderland – Ch. 02: Swimming in Her Own Tears",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/113948300/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-13%2F2e9e6dba-c9cd-1925-7f45-3da4b94269c5.mp3",
+     "date": "2026-01-16T17:57:35.000Z",
+     "duration": 457
+    },
+    {
+     "id": "storysteps:462a95ff-4ec7-4e60-a083-a83cd1bb3833",
+     "title": "Alice in Wonderland – Ch. 01: She Follows a Talking Rabbit",
+     "url": "https://anchor.fm/s/10ddb708c/podcast/play/113947327/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-13%2F9561d445-89f7-2913-90a2-d9e6fb8acfe7.mp3",
+     "date": "2026-01-13T19:51:57.000Z",
+     "duration": 434
+    }
+   ]
+  },
+  {
+   "id": "easystories",
+   "name": "Easy English Stories",
+   "lang": "en",
+   "note": "短い物語をゆっくり読む。言葉の説明つき",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/9b/ff/4a/9bff4a54-8a26-bf50-5f12-5766da923919/mza_8319172341598489893.jpg/300x300bb.jpg",
+   "link": "https://podcasters.spotify.com/pod/show/easyenglishstoriespod",
+   "episodes": [
+    {
+     "id": "easystories:5afa70da-29cd-4838-aee7-83ce59ed2fa5",
+     "title": "The New Year's Resolution Thief",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/132449920/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-11-28%2F440826239-44100-2-190944d6f7c6d.mp3",
+     "date": "2026-12-30T04:30:00.000Z",
+     "duration": 534
+    },
+    {
+     "id": "easystories:729c6205-fa17-4287-b3bf-5eedd3c9c9d2",
+     "title": "The Night the Zoo Animals Swapped",
+     "url": "https://traffic.megaphone.fm/APO8995255732.mp3",
+     "date": "2026-12-23T16:21:18.000Z",
+     "duration": 641
+    },
+    {
+     "id": "easystories:cf65ef2f-6514-40fa-8ecf-41cf7c44fe32",
+     "title": "The Last Train Before Christmas",
+     "url": "https://traffic.megaphone.fm/APO1695798831.mp3",
+     "date": "2026-12-16T19:42:24.000Z",
+     "duration": 661
+    },
+    {
+     "id": "easystories:bafa2094-15b4-4647-a2ed-47b22136cabb",
+     "title": "The Volcano Village",
+     "url": "https://traffic.megaphone.fm/APO5336140265.mp3",
+     "date": "2026-12-09T04:30:00.000Z",
+     "duration": 579
+    },
+    {
+     "id": "easystories:a481a725-65fb-45de-b203-49f921770608",
+     "title": "The Advent Calendar With 25 Strangers",
+     "url": "https://traffic.megaphone.fm/APO3036854809.mp3",
+     "date": "2026-12-02T17:05:46.000Z",
+     "duration": 534
+    },
+    {
+     "id": "easystories:fa8f9c56-5bd4-40f6-ae60-5afb2bae0633",
+     "title": "The Astronaut's Garden",
+     "url": "https://traffic.megaphone.fm/APO7779686827.mp3",
+     "date": "2026-11-25T04:30:00.000Z",
+     "duration": 598
+    },
+    {
+     "id": "easystories:091318c9-d9ed-4d41-81c6-8a34b7478596",
+     "title": "The App That Translated Cats",
+     "url": "https://traffic.megaphone.fm/APO6815385940.mp3",
+     "date": "2026-11-19T17:32:54.000Z",
+     "duration": 525
+    },
+    {
+     "id": "easystories:d106fe74-51b5-4330-a2ce-da370354bfa1",
+     "title": "The Town That Lost Its Colours",
+     "url": "https://traffic.megaphone.fm/APO6825278993.mp3",
+     "date": "2026-11-10T04:30:00.000Z",
+     "duration": 603
+    },
+    {
+     "id": "easystories:a2ee7631-76cc-4517-b642-7642fbd58c65",
+     "title": "The Bakery at 4 a.m.",
+     "url": "https://traffic.megaphone.fm/APO2842275676.mp3",
+     "date": "2026-11-04T04:30:00.000Z",
+     "duration": 588
+    },
+    {
+     "id": "easystories:09cca674-7d80-4a93-8761-34003bf8e352",
+     "title": "The Bee Who Got Lost in the City",
+     "url": "https://traffic.megaphone.fm/APO1811842462.mp3",
+     "date": "2026-10-28T04:30:00.000Z",
+     "duration": 555
+    },
+    {
+     "id": "easystories:de7ddb92-25d2-480a-b7d5-353b4cef5cb3",
+     "title": "The Key in the Flowerpot",
+     "url": "https://traffic.megaphone.fm/APO2614673837.mp3",
+     "date": "2026-10-19T04:00:00.000Z",
+     "duration": 532
+    },
+    {
+     "id": "easystories:7ff6e00f-2235-405b-a0d5-7f262011e227",
+     "title": "The Solar Repair Team",
+     "url": "https://traffic.megaphone.fm/APO3470096464.mp3",
+     "date": "2026-10-15T17:23:23.000Z",
+     "duration": 606
+    },
+    {
+     "id": "easystories:d93fa529-4100-4430-94a2-62e22ff6403e",
+     "title": "The Memory Cleaner",
+     "url": "https://traffic.megaphone.fm/APO2070949947.mp3",
+     "date": "2026-10-08T03:30:00.000Z",
+     "duration": 585
+    },
+    {
+     "id": "easystories:e201529f-1445-4a78-8a68-d33f4e665535",
+     "title": "The Piano in the Park",
+     "url": "https://traffic.megaphone.fm/APO5069966248.mp3",
+     "date": "2026-10-05T03:00:00.000Z",
+     "duration": 493
+    },
+    {
+     "id": "easystories:baf6f3ca-c10d-4c19-ba32-8b7fa259cc39",
+     "title": "The Underwater Postman",
+     "url": "https://traffic.megaphone.fm/APO2057628966.mp3",
+     "date": "2026-10-01T05:00:00.000Z",
+     "duration": 520
+    },
+    {
+     "id": "easystories:9be1de6c-0cf6-4efd-931c-3e070e8f8d62",
+     "title": "Easy English Stories: The Bicycle Race (B1-B2)",
+     "url": "https://traffic.megaphone.fm/APO1732106795.mp3",
+     "date": "2026-09-28T05:00:00.000Z",
+     "duration": 588
+    },
+    {
+     "id": "easystories:71ac2189-3e2a-492a-9ec1-913ac739e51e",
+     "title": "Easy English Stories: The Stargazer's Cafe (B1-B2)",
+     "url": "https://traffic.megaphone.fm/APO6175452679.mp3",
+     "date": "2026-09-25T19:56:09.000Z",
+     "duration": 581
+    },
+    {
+     "id": "easystories:576649d0-cd92-4cad-b440-62888c9f94a8",
+     "title": "Easy English Stories: The Train That Runs on Songs (B1-B2)",
+     "url": "https://traffic.megaphone.fm/APO8383514136.mp3",
+     "date": "2026-09-21T19:22:36.000Z",
+     "duration": 666
+    },
+    {
+     "id": "easystories:d549b15c-2d57-4b66-aadf-871f8d59333b",
+     "title": "Learn English with Stories: \"The Dragon Who Couldn't Breathe Fire\" (B1-B2 Listening Practice)",
+     "url": "https://traffic.megaphone.fm/APO6444623489.mp3",
+     "date": "2026-09-13T21:10:53.000Z",
+     "duration": 614
+    },
+    {
+     "id": "easystories:f68af757-a1f7-4497-b3c1-537059ab8122",
+     "title": "The Silent Festival",
+     "url": "https://traffic.megaphone.fm/APO3854253544.mp3",
+     "date": "2026-09-04T14:15:52.000Z",
+     "duration": 626
+    },
+    {
+     "id": "easystories:a8aca7c9-88d1-4d17-9d36-684c88948023",
+     "title": "The Map in the Attic",
+     "url": "https://traffic.megaphone.fm/APO8353341462.mp3",
+     "date": "2026-08-18T19:06:33.000Z",
+     "duration": 549
+    },
+    {
+     "id": "easystories:7d06eeae-8215-4d21-a057-4fb9d6eb2312",
+     "title": "The Long-Distance Letter",
+     "url": "https://traffic.megaphone.fm/APO7042754811.mp3",
+     "date": "2026-08-06T20:58:55.000Z",
+     "duration": 525
+    },
+    {
+     "id": "easystories:1cf1fbab-5998-4649-82b3-ad1a5972924d",
+     "title": "The AI Coffee Machine",
+     "url": "https://traffic.megaphone.fm/APO8433948276.mp3",
+     "date": "2026-07-26T17:57:03.000Z",
+     "duration": 600
+    },
+    {
+     "id": "easystories:fdf8b007-3263-4e62-a03a-eb8f628e1ed0",
+     "title": "The Shop of Lost Memories",
+     "url": "https://traffic.megaphone.fm/APO7020330040.mp3",
+     "date": "2026-07-19T17:21:28.000Z",
+     "duration": 686
+    },
+    {
+     "id": "easystories:b3f2cf7c-add1-4d7d-9353-4400731a303c",
+     "title": "The Bird Who Knew the Way",
+     "url": "https://traffic.megaphone.fm/APO6480974712.mp3",
+     "date": "2026-06-28T14:35:10.000Z",
+     "duration": 575
+    },
+    {
+     "id": "easystories:9ab89c0e-39f2-4d92-99ad-ff2851c51e4b",
+     "title": "The Girl Who Painted the Sky",
+     "url": "https://traffic.megaphone.fm/APO3743481076.mp3",
+     "date": "2026-05-30T11:35:52.000Z",
+     "duration": 637
+    },
+    {
+     "id": "easystories:b455e2f3-75de-4c10-85d6-045303aa03ec",
+     "title": "The Missing Umbrella",
+     "url": "https://traffic.megaphone.fm/APO8615309234.mp3",
+     "date": "2026-05-18T05:00:00.000Z",
+     "duration": 673
+    },
+    {
+     "id": "easystories:b647de7a-fb22-4a17-91b9-5d601852de55",
+     "title": "The Ghost in the Radio",
+     "url": "https://traffic.megaphone.fm/APO4371144048.mp3",
+     "date": "2026-05-05T12:04:55.000Z",
+     "duration": 658
+    },
+    {
+     "id": "easystories:93afe256-917d-4d82-8433-02cefecba111",
+     "title": "The Desert Bloom",
+     "url": "https://traffic.megaphone.fm/APO5721133690.mp3",
+     "date": "2026-04-14T20:21:15.000Z",
+     "duration": 655
+    },
+    {
+     "id": "easystories:71301ed0-0f24-4f2f-90a6-5401bb17796a",
+     "title": "The Whale's Song Learn Intermediate English: 5 Words About the Ocean",
+     "url": "https://traffic.megaphone.fm/APO9814001145.mp3",
+     "date": "2026-04-08T15:36:23.000Z",
+     "duration": 599
+    },
+    {
+     "id": "easystories:aaab0ac7-9f8c-4888-b922-aa95b0165e1d",
+     "title": "The Time-Traveling Watch",
+     "url": "https://traffic.megaphone.fm/APO1915962232.mp3",
+     "date": "2026-04-01T11:28:53.000Z",
+     "duration": 627
+    },
+    {
+     "id": "easystories:63fd62e7-8b92-4997-b112-2d52d75422df",
+     "title": "The Tree That Spoke in Dreams",
+     "url": "https://traffic.megaphone.fm/APO4625151018.mp3",
+     "date": "2026-03-23T20:10:16.000Z",
+     "duration": 585
+    },
+    {
+     "id": "easystories:4ca32ba8-f256-4419-bbe9-3a4c987475c3",
+     "title": "Dinner with a Martian?",
+     "url": "https://traffic.megaphone.fm/APO2311238835.mp3",
+     "date": "2026-03-16T15:58:12.000Z",
      "duration": 563
     },
     {
-     "id": "awoahiru:3c5511cd-4c80-4dd2-8722-f2f9dcd39dc8",
-     "title": "仕事をください！",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/121871451/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-23%2Fdcea6209-0238-c828-ca9f-56691417dbc0.mp3",
-     "date": "2026-06-23T08:33:38.000Z",
-     "duration": 856
+     "id": "easystories:9e7c8414-439d-44f3-a10b-056afbc4aba6",
+     "title": "The Secret Ingredient: A Short Story for English Learners (B1-B2)",
+     "url": "https://traffic.megaphone.fm/APO5593627183.mp3",
+     "date": "2026-03-10T21:11:56.000Z",
+     "duration": 649
     },
     {
-     "id": "awoahiru:bf6e1a12-4d7c-4e1a-8174-0f6a2f2f3ea2",
-     "title": "にんケットの帰り道",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/121778640/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-21%2F5fb4949f-bb70-79af-db81-05037c47edd7.mp3",
-     "date": "2026-06-21T10:58:18.000Z",
-     "duration": 707
+     "id": "easystories:f19a5a8e-3e4a-4e93-9243-aad6452a63e5",
+     "title": "The Giant’s Garden",
+     "url": "https://traffic.megaphone.fm/APO2138598329.mp3",
+     "date": "2026-03-03T08:25:20.000Z",
+     "duration": 535
     },
     {
-     "id": "awoahiru:04d9cfe1-65b1-4ae1-8be7-a807337d639d",
-     "title": "にんケットで、ちょっと変わったフォトコンテストやります",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/121697620/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-19%2F3ebcc51f-ba83-7725-9fad-2a5847b49666.mp3",
-     "date": "2026-06-19T06:41:10.000Z",
-     "duration": 681
+     "id": "easystories:239021b5-7461-46da-a7d4-a4ab498756b4",
+     "title": "Learn English with Stories: The Library on the Moon (B1-B2 Intermediate)",
+     "url": "https://traffic.megaphone.fm/APO9646004574.mp3",
+     "date": "2026-02-27T04:30:00.000Z",
+     "duration": 587
     },
     {
-     "id": "awoahiru:940a231a-1b8f-4cd8-ac77-07f3c2304427",
-     "title": "たけるキテイル",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/121645225/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-18%2F12051199-fb3b-8c50-8cd5-f5b40d5f5e3d.mp3",
-     "date": "2026-06-18T04:07:31.000Z",
-     "duration": 936
+     "id": "easystories:da3aea0c-9f60-4744-8864-bc99c7f3d8ea",
+     "title": "The Potion of Pure Luck",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/115998262/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-24%2F418761660-44100-2-332705765ff72.mp3",
+     "date": "2026-02-25T07:00:00.000Z",
+     "duration": 561
     },
     {
-     "id": "awoahiru:9ae2bd88-3903-486b-aba8-0b6e17f85f66",
-     "title": "【無益回】オロチのダジャレ講座",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/121212342/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-9%2F425785517-44100-2-e120145d1a2f5.mp3",
-     "date": "2026-06-09T06:51:25.000Z",
-     "duration": 485
+     "id": "easystories:63cc6faf-d22a-469c-84b3-900bbe9402bd",
+     "title": "The Midnight Baker",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/115887273/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-22%2F418613275-44100-2-220dd9832802c.mp3",
+     "date": "2026-02-23T04:00:00.000Z",
+     "duration": 613
     },
     {
-     "id": "awoahiru:15e46140-a337-4e95-a847-f3ff2e82662d",
-     "title": "「好きなことを仕事にする」が、いつも正解とは限らないと思った話",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/121157429/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-5-8%2Fab558732-b0c9-0c44-8495-79dceef1f147.mp3",
-     "date": "2026-06-08T07:26:00.000Z",
-     "duration": 867
-    },
-    {
-     "id": "awoahiru:f499aee6-717a-42f9-9de5-f8d0bcbc427b",
-     "title": "Substackでどう振る舞えばいいかわからない人へ",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/120700501/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-29%2F425101821-44100-2-761c508d0cd3b.mp3",
-     "date": "2026-05-29T02:58:56.000Z",
-     "duration": 1077
-    },
-    {
-     "id": "awoahiru:883ca09b-8aad-4020-893b-151269487abd",
-     "title": "Xに疲れた僕が、Substackにいる理由。",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/120652764/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-28%2Fa99c8090-9d25-5363-dfd4-4c6cd1b548d1.mp3",
-     "date": "2026-05-28T04:28:13.000Z",
-     "duration": 502
-    },
-    {
-     "id": "awoahiru:94cbd5ce-3a7a-439c-bfe2-fc262ffb43ba",
-     "title": "Brainを出せる人を見て、素直にすごいと思った話",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/120604780/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-27%2F99c59df2-6170-4c63-c172-3f482bda88b3.mp3",
-     "date": "2026-05-27T07:08:14.000Z",
+     "id": "easystories:50907e46-2c71-47bb-996e-64ef93153884",
+     "title": "The Robot With A Hobby",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/115744847/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-19%2F418423671-44100-2-91a8c2552785e.mp3",
+     "date": "2026-02-19T16:57:53.000Z",
      "duration": 513
     },
     {
-     "id": "awoahiru:be9ffd62-cd96-4013-8d8e-8dcd4fcb4ff7",
-     "title": "あなたのSubstack記事が読まれない理由3選",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/120370322/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-22%2F424663852-44100-2-dafe433da6684.mp3",
-     "date": "2026-05-22T05:17:12.000Z",
-     "duration": 1051
+     "id": "easystories:0c408441-459b-43cf-97a2-6c1834a073a7",
+     "title": "The Last Green Valley",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/115585181/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-16%2F418208528-44100-2-958f0adee071d.mp3",
+     "date": "2026-02-16T15:12:10.000Z",
+     "duration": 571
     },
     {
-     "id": "awoahiru:038a33b0-e7d7-4a61-86f6-991467a65853",
-     "title": "人生に迷ったら、Ninja DAOに来るといいかもしれない",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/120317468/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-21%2F8294d66e-6a08-70ae-ef71-c1a6d64434bb.mp3",
-     "date": "2026-05-21T05:25:56.000Z",
-     "duration": 825
+     "id": "easystories:f914030e-68df-49d1-966b-2f384279cb46",
+     "title": "The Island Storm",
+     "url": "https://traffic.megaphone.fm/APO8413226514.mp3",
+     "date": "2026-02-12T04:30:00.000Z",
+     "duration": 589
     },
     {
-     "id": "awoahiru:afa7cf77-97e9-4a82-a6af-c8acf2fde832",
-     "title": "Substack、X、Threadsに同じ投稿を出してみたら、反応がぜんぜん違って面白かったです",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/120264603/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-20%2F424520802-44100-2-59a5c9ae9e18c.mp3",
-     "date": "2026-05-20T06:15:34.000Z",
-     "duration": 994
+     "id": "easystories:14961846-55b2-42c8-a6c3-3a16de9ee34d",
+     "title": "Quintus and the Golden Dragon",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/115201996/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-8%2F417697987-44100-2-4d83d2438d24f.mp3",
+     "date": "2026-02-09T04:30:00.000Z",
+     "duration": 611
     },
     {
-     "id": "awoahiru:e1f86b4d-e7c2-43cc-ac58-1a27fbbbaf2d",
-     "title": "Topviewの新ツール「Drama Studio」を画面共有しながら解説",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/120149098/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-18%2F424365496-44100-2-6ed72bab0808e.mp3",
-     "date": "2026-05-18T07:17:28.000Z",
-     "duration": 2624
+     "id": "easystories:b020ca36-9edc-4302-b801-291fd7dbdcd6",
+     "title": "Lost in the Woods (A Story of Rescue)",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/114868009/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-1-1%2F417251880-44100-2-5bcd1f0885bbc.mp3",
+     "date": "2026-02-02T06:00:00.000Z",
+     "duration": 535
     },
     {
-     "id": "awoahiru:245cc4e1-aba8-4848-bdd5-de33539fcbb8",
-     "title": "CNP4周年の日に、スヌーピーのことを考えた",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/120015839/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-15%2F5e43b9e5-7e69-79a2-152e-594cab07302a.mp3",
-     "date": "2026-05-15T01:39:18.000Z",
-     "duration": 1220
+     "id": "easystories:a78cff7b-3910-465e-a7da-b59aede37aee",
+     "title": "Unexpected Friendship (The Library of Memories)",
+     "url": "https://traffic.megaphone.fm/APO8856866155.mp3",
+     "date": "2026-01-15T23:00:24.000Z",
+     "duration": 618
     },
     {
-     "id": "awoahiru:ddb7bece-89d1-48a8-ac12-6b717d2efcf3",
-     "title": "Seedance2.0で作ったAI動画を、ショート動画として伸ばす3つのコツ",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119963726/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-14%2Fde08b744-9e3c-0cf6-31f8-bfedba7840a0.mp3",
-     "date": "2026-05-14T04:05:43.000Z",
-     "duration": 918
+     "id": "easystories:704c6c2f-8d43-4c42-9a65-57675d905c3c",
+     "title": "Space War",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/113660114/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-0-7%2F415690314-44100-2-86400e49836d3.mp3",
+     "date": "2026-01-07T22:11:20.000Z",
+     "duration": 669
     },
     {
-     "id": "awoahiru:a028e67a-b9ff-4d59-8b9a-8a6affcef556",
-     "title": "Ninja DAOがやばい。AI動画コンテストがやばい。",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119799509/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-11%2F423897955-44100-2-2ea3926da429.mp3",
-     "date": "2026-05-11T05:59:55.000Z",
-     "duration": 1440
+     "id": "easystories:92b63a7c-de05-4c52-a393-9e14b3136df2",
+     "title": "The Underwater City (Science & Nature)",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/113283122/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-30%2F415213173-44100-2-272de0d9eef65.mp3",
+     "date": "2025-12-30T12:00:35.000Z",
+     "duration": 625
     },
     {
-     "id": "awoahiru:4450103c-3ddc-4a87-9af0-310e2b8a539e",
-     "title": "【感謝】CNPぬいぐるみとゆるキャラに会いに行く旅（最終回）配信アーカイブ",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119756095/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-10%2Fdb7b1728-31cc-cb26-c153-f2963eb2c950.mp3",
-     "date": "2026-05-10T05:49:21.000Z",
-     "duration": 7152
+     "id": "easystories:834f4b28-da7d-4df8-8c9d-935eb562cb59",
+     "title": "Lost City in the Jungle (Easy English Story)",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/112743064/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-16%2F414524066-44100-2-689fc10148f87.mp3",
+     "date": "2025-12-22T06:30:00.000Z",
+     "duration": 542
     },
     {
-     "id": "awoahiru:77ceaf86-e3f8-42f0-8648-22945930c1ad",
-     "title": "CNPとゆるキャラに会いに行く旅（Substack生配信アーカイブ）明日が最終回",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119727891/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-9%2Fd7fce083-185c-39c9-ebeb-ce67d4fab871.mp3",
-     "date": "2026-05-09T09:26:59.000Z",
-     "duration": 5225
+     "id": "easystories:2340536d-20b9-44c3-8807-32d783e3c3e5",
+     "title": "Deep Space Voyage (Easy English Story)",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/112510417/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-11%2F414228012-44100-2-4f8a660379806.mp3",
+     "date": "2025-12-15T06:00:00.000Z",
+     "duration": 580
     },
     {
-     "id": "awoahiru:e2f7753c-4864-40d7-9672-836110a3114c",
-     "title": "CNPとゆるキャラの旅【収録配信】",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119671820/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-8%2F701dde43-973a-5c89-60e6-89c5010e567d.mp3",
-     "date": "2026-05-08T04:00:32.000Z",
-     "duration": 3919
+     "id": "easystories:cd35ca94-c492-4fa8-bf53-0a4b607fac62",
+     "title": "The Rooftop Falcon (Easy English Story)",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/112334373/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-11-8%2F414002809-44100-2-10c85f8b6b19f.mp3",
+     "date": "2025-12-08T21:30:15.000Z",
+     "duration": 650
     },
     {
-     "id": "awoahiru:3b312999-6f1d-4d86-9704-db6eec8b1da5",
-     "title": "CNPぬいぐるみと、ゆるキャラを探す小さな旅",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119618032/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-7%2Fe552d088-08ff-7a2c-8208-5ba6c29d3824.mp3",
-     "date": "2026-05-07T03:00:01.000Z",
-     "duration": 1002
+     "id": "easystories:224dc40e-43e9-4ee2-8f4f-c25e00c2c5d0",
+     "title": "The Last Satellite and the Space Race (Easy English Story)",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/111697645/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-25%2F413153097-44100-2-1590e560b42cc.m4a",
+     "date": "2025-12-01T06:00:00.000Z",
+     "duration": 670
     },
     {
-     "id": "awoahiru:95c77c84-722e-4c88-a991-5142f802f44a",
-     "title": "質問に答えるだけで、コンテンツは生まれます",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119450999/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-4%2F423421426-44100-2-b5c1c41586b23.mp3",
-     "date": "2026-05-04T10:32:11.000Z",
-     "duration": 941
+     "id": "easystories:10888210-cc04-45fe-a68d-e0047a2d0c1a",
+     "title": "The Mystery of the Pink Snow (Easy English Story)",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/111696549/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-25%2F413151571-44100-2-b896c5dd76061.m4a",
+     "date": "2025-11-25T17:21:05.000Z",
+     "duration": 660
     },
     {
-     "id": "awoahiru:65716c87-7d03-467f-9cd6-a730c0e103ff",
-     "title": "Seedance 2.0、無料で使える方法がありました",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119325774/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-4-1%2F0f6c6472-415e-84dd-f1fa-0fc74edbc729.mp3",
-     "date": "2026-05-01T06:31:18.000Z",
-     "duration": 1348
+     "id": "easystories:7701ca1f-523d-4b85-b95a-aa98fcaa15bc",
+     "title": "The Talking Turtle (Easy English Story)",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/110805177/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-10-6%2F410748847-44100-2-7004df173370c.m4a",
+     "date": "2025-11-06T19:49:50.000Z",
+     "duration": 316
     },
     {
-     "id": "awoahiru:63e1fa7c-03a3-4c6a-9cec-dc087728ba1e",
-     "title": "AI動画の3年後を、ちょっと覗いてみたくなりました",
-     "url": "https://anchor.fm/s/10dc17f24/podcast/play/119272084/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2026-3-30%2F423178861-44100-2-20737eeb4443c.mp3",
-     "date": "2026-04-30T08:09:53.000Z",
-     "duration": 639
+     "id": "easystories:1ad7b90e-225a-4d2a-add6-cb0636b12d9f",
+     "title": "A Dragon's First Flight",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/110009412/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-21%2F409701146-44100-2-2475733d4353a.m4a",
+     "date": "2025-10-27T06:00:00.000Z",
+     "duration": 456
+    },
+    {
+     "id": "easystories:4cc4c56c-1060-4ac7-a076-6278c3166e28",
+     "title": "The Warmth of the Yarn",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/109897242/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-19%2F409555034-44100-2-f9180528134ae.m4a",
+     "date": "2025-10-23T05:00:00.000Z",
+     "duration": 345
+    },
+    {
+     "id": "easystories:0a4b48e3-1a5e-43e6-8c97-a21b2af4a57b",
+     "title": "The Lost City of Zephyr",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/109896224/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-19%2F409553685-44100-2-4b490a1619d1f.m4a",
+     "date": "2025-10-20T05:00:00.000Z",
+     "duration": 480
+    },
+    {
+     "id": "easystories:50fd00ed-557b-4b78-883f-c5ee918f1955",
+     "title": "Nature Story: The Quiet Reward of the Bluebird - Slow & Clear English Story",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/109561617/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-12%2F409117326-44100-2-66439e34cf8fe.m4a",
+     "date": "2025-10-14T06:00:00.000Z",
+     "duration": 460
+    },
+    {
+     "id": "easystories:fce4fd0c-069f-49d0-8fd7-0eac114ddb1a",
+     "title": "Space Story: The Silent Song of Nebula 7",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/109177476/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-9-3%2F408616539-44100-2-06bc5d17e5d17.m4a",
+     "date": "2025-10-07T05:00:00.000Z",
+     "duration": 506
+    },
+    {
+     "id": "easystories:0b50fc2f-4ba1-4025-95dd-379493c3b1df",
+     "title": "The Corner Table Routine",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/108916342/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-28%2F408278071-44100-2-1552441dd5d27.m4a",
+     "date": "2025-09-30T04:00:00.000Z",
+     "duration": 409
+    },
+    {
+     "id": "easystories:3a39492b-791b-469a-9032-d774613a56b2",
+     "title": "Ocean Cleanup Story: The Lighthouse",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/108868511/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-26%2F408216540-44100-2-db58d4da215ff.m4a",
+     "date": "2025-09-27T05:00:00.000Z",
+     "duration": 377
+    },
+    {
+     "id": "easystories:21c0daf0-7cae-45eb-9c37-a92a6f56dbe6",
+     "title": "The Last Rune of Oakhaven",
+     "url": "https://anchor.fm/s/1012dca38/podcast/play/107800604/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-8-4%2F406857982-44100-2-e0373502a54ac.m4a",
+     "date": "2025-09-04T13:29:04.000Z",
+     "duration": 374
+    }
+   ]
+  },
+  {
+   "id": "bbc6",
+   "name": "6 Minute English",
+   "lang": "en",
+   "note": "BBCの6分番組。2人で話す",
+   "art": "https://is1-ssl.mzstatic.com/image/thumb/Podcasts211/v4/ba/98/35/ba9835eb-1ef3-60e4-bf05-3d141b8d1c7a/mza_3844641997714022659.jpg/300x300bb.jpg",
+   "link": "http://www.bbc.co.uk/programmes/p02pc9tn",
+   "episodes": [
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pvfs6d",
+     "title": "What makes a good gift?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pvfnw7.mp3",
+     "date": "2026-12-24T11:00:00.000Z",
+     "duration": 400
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0ptq39n",
+     "title": "How to enjoy winter",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ptq316.mp3",
+     "date": "2026-12-17T09:01:00.000Z",
+     "duration": 411
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0psgn8p",
+     "title": "The future of Vietnam’s coffee",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0psghlz.mp3",
+     "date": "2026-12-10T10:20:00.000Z",
+     "duration": 400
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pr6jv8",
+     "title": "Is ignoring someone ever OK?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pr6j7k.mp3",
+     "date": "2026-12-03T09:58:00.000Z",
+     "duration": 373
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0ppzy2r",
+     "title": "Is Gen Z getting less intelligent?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ppzxv4.mp3",
+     "date": "2026-11-26T09:31:00.000Z",
+     "duration": 402
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pnt62q",
+     "title": "Are microplastics harming us?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pnsz8p.mp3",
+     "date": "2026-11-19T10:07:00.000Z",
+     "duration": 403
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pmkr5c",
+     "title": "Learning from different generations",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pmkqml.mp3",
+     "date": "2026-11-12T09:59:00.000Z",
+     "duration": 411
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pldm3h",
+     "title": "Could vaccines cure cancer?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pldlfg.mp3",
+     "date": "2026-11-05T09:36:00.000Z",
+     "duration": 399
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pk7d0p",
+     "title": "Is aircon the answer to a heating world?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pk7c8b.mp3",
+     "date": "2026-10-29T09:09:00.000Z",
+     "duration": 379
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0phz9z7",
+     "title": "What should you eat for a better night’s sleep?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0phyzz9.mp3",
+     "date": "2026-10-22T09:56:00.000Z",
+     "duration": 423
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pgs2w6",
+     "title": "Why has gold got so expensive?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pgs15w.mp3",
+     "date": "2026-10-15T09:24:00.000Z",
+     "duration": 419
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pflmn5",
+     "title": "Are people drinking less alcohol?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pfllv6.mp3",
+     "date": "2026-10-08T08:28:00.000Z",
+     "duration": 409
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pdc9cq",
+     "title": "Why does heartbreak hurt so much?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pdc7mz.mp3",
+     "date": "2026-10-01T09:47:00.000Z",
+     "duration": 393
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pc61lm",
+     "title": "Why do we itch?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pc618w.mp3",
+     "date": "2026-09-24T07:47:00.000Z",
+     "duration": 382
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0pb0rd0",
+     "title": "Is rejection good for us?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0pb0qlf.mp3",
+     "date": "2026-09-17T08:34:00.000Z",
+     "duration": 381
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0p8w5sh",
+     "title": "Can apps teach you a language?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0p8w5by.mp3",
+     "date": "2026-09-10T07:46:00.000Z",
+     "duration": 397
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0p7p9b8",
+     "title": "Climate change and extreme weather",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0p7p91r.mp3",
+     "date": "2026-09-03T08:33:00.000Z",
+     "duration": 396
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0p6j3xx",
+     "title": "How do we describe smells?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0p6j2hz.mp3",
+     "date": "2026-08-27T09:16:00.000Z",
+     "duration": 397
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0p5h8tg",
+     "title": "Sharing the road with driverless cars",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0p5h6cg.mp3",
+     "date": "2026-08-20T13:13:00.000Z",
+     "duration": 397
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0p478fw",
+     "title": "Who does the housework?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0p4779b.mp3",
+     "date": "2026-08-13T08:30:00.000Z",
+     "duration": 395
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0p2yh63",
+     "title": "How do climate scientists make predictions?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0p2ygrc.mp3",
+     "date": "2026-08-06T09:11:00.000Z",
+     "duration": 399
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0p1qc9j",
+     "title": "The Enhanced Games",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0p1q8ns.mp3",
+     "date": "2026-07-30T14:14:00.000Z",
+     "duration": 397
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0ny2k8s",
+     "title": "Children in warzones",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ny2jn5.mp3",
+     "date": "2026-07-23T14:03:00.000Z",
+     "duration": 404
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0ny2bm8",
+     "title": "What's in a footballer's brain?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ny289g.mp3",
+     "date": "2026-07-16T14:00:00.000Z",
+     "duration": 389
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nxqs31",
+     "title": "Should we cycle more?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nxqqhc.mp3",
+     "date": "2026-07-09T09:19:00.000Z",
+     "duration": 373
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nwb7hm",
+     "title": "Rude emails",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nwb722.mp3",
+     "date": "2026-07-02T08:19:00.000Z",
+     "duration": 394
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0ntzwl0",
+     "title": "Stress-free family meals",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ntzw6q.mp3",
+     "date": "2026-06-25T08:41:00.000Z",
+     "duration": 405
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nsp28m",
+     "title": "Limiting screen time for children",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nsp04k.mp3",
+     "date": "2026-06-18T10:18:00.000Z",
+     "duration": 407
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nrcjdn",
+     "title": "How advertisers make us spend money",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nrcdc1.mp3",
+     "date": "2026-06-11T11:17:00.000Z",
+     "duration": 395
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nq06hm",
+     "title": "The power of poetry",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nq04vv.mp3",
+     "date": "2026-06-04T09:37:00.000Z",
+     "duration": 395
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nnpsqf",
+     "title": "Living with debt",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nnpnyn.mp3",
+     "date": "2026-05-28T08:10:00.000Z",
+     "duration": 397
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nmg0q1",
+     "title": "Making cities feel quieter",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nmfyjw.mp3",
+     "date": "2026-05-21T09:10:00.000Z",
+     "duration": 397
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nl4mwz",
+     "title": "How reading shapes your brain",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nl4l5w.mp3",
+     "date": "2026-05-14T09:32:00.000Z",
+     "duration": 395
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0njsn2d",
+     "title": "Searching for life on another planet",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0njskv5.mp3",
+     "date": "2026-05-07T08:00:00.000Z",
+     "duration": 396
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nhfvyw",
+     "title": "Should we eat ultra-processed food?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nhfvh9.mp3",
+     "date": "2026-04-30T08:13:00.000Z",
+     "duration": 402
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0ng2d84",
+     "title": "Why are we all so stressed?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ng2c3n.mp3",
+     "date": "2026-04-23T09:11:00.000Z",
+     "duration": 402
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0ndq0lv",
+     "title": "Love the foods you hate",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0ndpzkz.mp3",
+     "date": "2026-04-16T10:14:00.000Z",
+     "duration": 401
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nccgt3",
+     "title": "The future of food",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nccg0b.mp3",
+     "date": "2026-04-09T08:33:00.000Z",
+     "duration": 407
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0nb6y5v",
+     "title": "Are saunas good for you?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0nb6w9d.mp3",
+     "date": "2026-04-02T08:50:00.000Z",
+     "duration": 394
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0n8vl35",
+     "title": "Weight loss drugs",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0n8vh7b.mp3",
+     "date": "2026-03-26T10:11:00.000Z",
+     "duration": 391
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0n7j4vf",
+     "title": "How do we adapt to the cold?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0n7j0wx.mp3",
+     "date": "2026-03-19T09:44:00.000Z",
+     "duration": 406
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0n63cwm",
+     "title": "Should we pay more for chocolate?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0n63bjf.mp3",
+     "date": "2026-03-12T09:04:00.000Z",
+     "duration": 381
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0n4qt65",
+     "title": "Why are some animals black and white?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0n4qrq1.mp3",
+     "date": "2026-03-05T09:38:00.000Z",
+     "duration": 397
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0n3bs52",
+     "title": "The power of pepper",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0n3bp8v.mp3",
+     "date": "2026-02-26T09:54:00.000Z",
+     "duration": 406
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0n1zykf",
+     "title": "Dreaming of being a chef",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0n1zt73.mp3",
+     "date": "2026-02-19T10:40:00.000Z",
+     "duration": 403
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0n0lt2t",
+     "title": "Artistic swimming",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0n0lpmj.mp3",
+     "date": "2026-02-12T09:32:00.000Z",
+     "duration": 406
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mz6ct3",
+     "title": "Rethinking dyslexia",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mz6968.mp3",
+     "date": "2026-02-05T09:49:00.000Z",
+     "duration": 407
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mxsk0g",
+     "title": "Why are billionaires building bunkers?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mxsj9g.mp3",
+     "date": "2026-01-29T09:02:00.000Z",
+     "duration": 423
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mwg961",
+     "title": "Scared to speak English?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mwg48x.mp3",
+     "date": "2026-01-22T11:39:00.000Z",
+     "duration": 431
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mv3x5r",
+     "title": "What English phrases really mean",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mv3rzk.mp3",
+     "date": "2026-01-15T11:19:00.000Z",
+     "duration": 398
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0msrvvl",
+     "title": "Is social media dead?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0msrrsp.mp3",
+     "date": "2026-01-08T10:14:00.000Z",
+     "duration": 397
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mrg73b",
+     "title": "Is it OK to disagree?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mrg671.mp3",
+     "date": "2026-01-01T09:30:00.000Z",
+     "duration": 399
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mqb9h7",
+     "title": "Was Christmas better in the past?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mqb66k.mp3",
+     "date": "2025-12-25T10:00:00.000Z",
+     "duration": 411
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mpbccb",
+     "title": "Finding and eating wild food",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mpbbnq.mp3",
+     "date": "2025-12-18T10:17:00.000Z",
+     "duration": 396
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mmwhsn",
+     "title": "How are horses helping to heal humans?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mmwdys.mp3",
+     "date": "2025-12-11T09:12:00.000Z",
+     "duration": 401
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mljpc3",
+     "title": "What’s your favourite flavour of crisp?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mljn3d.mp3",
+     "date": "2025-12-04T12:45:00.000Z",
+     "duration": 396
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mk3d0p",
+     "title": "How are influencers affecting politics?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mk3cw9.mp3",
+     "date": "2025-11-27T08:50:00.000Z",
+     "duration": 401
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mhrcr5",
+     "title": "Do you have good dining etiquette?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mhrbx9.mp3",
+     "date": "2025-11-20T09:35:00.000Z",
+     "duration": 394
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mg882t",
+     "title": "How important is play?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mg86hg.mp3",
+     "date": "2025-11-13T09:00:00.000Z",
+     "duration": 400
+    },
+    {
+     "id": "bbc6:urn:bbc:podcast:p0mdyhc0",
+     "title": "Do you like garlic?",
+     "url": "https://open.live.bbc.co.uk/mediaselector/6/redir/version/2.0/mediaset/audio-nondrm-download-rss-low/proto/https/vpid/p0mdyh4m.mp3",
+     "date": "2025-11-06T10:00:00.000Z",
+     "duration": 401
     }
    ]
   }

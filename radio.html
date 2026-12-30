@@ -2,46 +2,75 @@
 <html lang="ja">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#05060c">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f0d0b">
   <title>寝る前ラジオ</title>
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
-  <link rel="stylesheet" href="radio.css?v=1">
+  <link rel="stylesheet" href="radio.css?v=2">
 </head>
 <body>
+  <svg hidden>
+    <symbol id="i-play" viewBox="0 0 24 24"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11-6.8a1 1 0 0 0 0-1.72l-11-6.8A1 1 0 0 0 8 5.2Z" fill="currentColor"/></symbol>
+    <symbol id="i-pause" viewBox="0 0 24 24"><rect x="6" y="5" width="4.5" height="14" rx="1.4" fill="currentColor"/><rect x="13.5" y="5" width="4.5" height="14" rx="1.4" fill="currentColor"/></symbol>
+    <symbol id="i-next" viewBox="0 0 24 24"><path d="M5 6v12a.8.8 0 0 0 1.25.66L15 12.66V18a1.25 1.25 0 0 0 2.5 0V6A1.25 1.25 0 0 0 15 6v5.34L6.25 5.34A.8.8 0 0 0 5 6Z" fill="currentColor"/></symbol>
+    <symbol id="i-back" viewBox="0 0 24 24"><path d="M4.5 12a7.5 7.5 0 1 0 2.6-5.7M4.5 3.5v4h4" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+  </svg>
+
   <main>
-    <a class="back" href="./">← My Study Tube</a>
-    <h1>🌙 寝る前ラジオ</h1>
-    <p class="lead">流しはじめたら、電源ボタンで画面を消してOK。</p>
+    <a class="home" href="./">‹ My Study Tube</a>
+    <h1>寝る前ラジオ</h1>
 
-    <section class="now" aria-label="いま流す回">
-      <p class="show" id="nowShow"></p>
-      <h2 id="nowTitle"></h2>
-      <input type="range" id="seek" min="0" max="100" value="0" aria-label="再生位置">
-      <div class="times"><span id="cur">0:00</span><span id="dur"></span></div>
-      <div class="controls">
-        <button id="back15" aria-label="15秒もどる">−15秒</button>
-        <button id="play" class="play">流す</button>
-        <button id="skip" aria-label="次の回">次の回</button>
+    <section class="player" id="player" aria-label="いま流す回">
+      <img class="cover" id="cover" alt="" width="300" height="300">
+      <div class="info">
+        <p class="show" id="nowShow"></p>
+        <h2 id="nowTitle"></h2>
       </div>
-      <p class="status" id="status" role="status"></p>
+      <div class="seekbox">
+        <input type="range" id="seek" min="0" max="100" step="0.1" value="0" aria-label="再生位置">
+        <div class="times"><span id="cur">0:00</span><span id="dur"></span></div>
+      </div>
+      <div class="controls">
+        <button id="back15" class="round" aria-label="15秒もどる"><svg><use href="#i-back"/></svg><small>15</small></button>
+        <button id="play" class="round main-play" aria-label="流す"><svg><use href="#i-play"/></svg></button>
+        <button id="skip" class="round" aria-label="次の回"><svg><use href="#i-next"/></svg></button>
+      </div>
+      <p class="message" id="message" role="status"></p>
     </section>
 
-    <section>
-      <h3>何分で止める？</h3>
-      <div class="chips" id="timers"></div>
+    <section class="card">
+      <div class="card-head">
+        <h3 id="timerLabel">おやすみタイマー</h3>
+        <output id="timerOut"></output>
+      </div>
+      <div class="bar" aria-hidden="true"><i id="timerBar"></i></div>
+      <div class="tiles" id="timers" role="radiogroup" aria-labelledby="timerLabel"></div>
     </section>
 
-    <section>
-      <h3>番組</h3>
-      <div class="chips" id="shows"></div>
-      <p class="note" id="showNote"></p>
+    <section class="card">
+      <div class="card-head">
+        <h3 id="speedLabel">再生速度</h3>
+        <output id="speedOut"></output>
+      </div>
+      <div class="segments" id="speeds" role="radiogroup" aria-labelledby="speedLabel"></div>
+    </section>
+
+    <section class="library">
+      <div class="segments" id="langs" role="radiogroup" aria-label="ことば"></div>
+      <div class="shows" id="shows" role="radiogroup" aria-label="番組"></div>
       <ol id="list"></ol>
       <button id="more" class="more">もっと見る</button>
     </section>
   </main>
+
+  <div class="mini" id="mini" hidden>
+    <img id="miniCover" alt="" width="44" height="44">
+    <button class="mini-title" id="miniTitle" aria-label="再生画面へもどる"></button>
+    <button id="miniPlay" class="round" aria-label="流す"><svg><use href="#i-play"/></svg></button>
+  </div>
+
   <audio id="audio" preload="none"></audio>
-  <script src="data/radio.js?v=1"></script>
-  <script src="radio.js?v=1"></script>
+  <script src="data/radio.js?v=2"></script>
+  <script src="radio.js?v=2"></script>
 </body>
 </html>

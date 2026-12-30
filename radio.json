@@ -1,0 +1,8 @@
+{
+  "shows": [
+    {"id": "kensuu", "name": "けんすうスピーク", "by": "けんすう", "note": "AI時代の生き残り方・考え方を長く語る", "rss": "https://anchor.fm/s/10a4dac28/podcast/rss", "minDuration": 600, "limit": 40, "skip": "ゲスト|対談"},
+    {"id": "creatorsai", "name": "クリエイターズAI", "by": "gamaccho", "note": "AIと映像づくりの話（語りはAIの声）", "rss": "https://rss.listen.style/p/creators-ai/rss", "minDuration": 180, "limit": 80},
+    {"id": "mimiai", "name": "耳で学ぶAI", "by": "矢野哲平", "note": "AIの新しい話を、やさしくまとめる", "rss": "https://anchor.fm/s/f01dd6e8/podcast/rss", "minDuration": 480, "limit": 40, "skip": "ゲスト|対談"},
+    {"id": "awoahiru", "name": "AIで、なんとかなるラジヲ。", "by": "アヲアヒル", "note": "AIで仕事と創作をためす途中の声", "rss": "https://anchor.fm/s/10dc17f24/podcast/rss", "minDuration": 480, "limit": 40, "skip": "ゲスト|対談"}
+  ]
+}

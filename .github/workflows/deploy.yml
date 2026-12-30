@@ -36,12 +36,14 @@ jobs:
           YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: |
           if [ -n "$YOUTUBE_API_KEY" ]; then npm run fetch; else echo "Secret がないので、リポジトリ内の data/videos.js をそのまま使います"; fi
+      - name: 寝る前ラジオの新しい回を取得
+        run: npm run radio || echo "読めなかったので、リポジトリ内の data/radio.js をそのまま使います"
       - name: 公開するファイルをまとめる
         run: |
           mkdir _site
-          cp -r index.html app.js style.css data _site/
+          cp -r index.html app.js style.css radio.html radio.js radio.css data _site/
           # 公開のたびに番号を変えて、ブラウザが古い写しを使わないようにする
-          sed -i -E "s/\?v=[A-Za-z0-9-]+/?v=${{ github.run_id }}/g" _site/index.html
+          sed -i -E "s/\?v=[A-Za-z0-9-]+/?v=${{ github.run_id }}/g" _site/index.html _site/radio.html
       - uses: actions/configure-pages@v5
       - uses: actions/upload-pages-artifact@v3
       - id: deployment

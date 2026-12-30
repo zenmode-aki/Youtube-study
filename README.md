@@ -21,6 +21,10 @@
 - `shorts`：`true` ならショートも入れる（自分のチャンネルだけ）
 - `category`：`categories` の `id` のどれか
 
+## 寝る前ラジオ（radio.html）
+
+日本語で1人が語るポッドキャストを、サイトの中で流すページ。番組が RSS で配っている音声を直接流すので、スマホの画面を消しても音が続く。音声ファイルはこのリポジトリに置かない。番組を足すときは [radio.json](radio.json) の `shows` に1行足す（`npm run radio` で `data/radio.js` を作る）。
+
 ## 手元で動かす
 
 ```sh

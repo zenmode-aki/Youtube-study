@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#05060c">
+  <title>寝る前ラジオ</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌙</text></svg>">
+  <link rel="stylesheet" href="radio.css?v=1">
+</head>
+<body>
+  <main>
+    <a class="back" href="./">← My Study Tube</a>
+    <h1>🌙 寝る前ラジオ</h1>
+    <p class="lead">流しはじめたら、電源ボタンで画面を消してOK。</p>
+
+    <section class="now" aria-label="いま流す回">
+      <p class="show" id="nowShow"></p>
+      <h2 id="nowTitle"></h2>
+      <input type="range" id="seek" min="0" max="100" value="0" aria-label="再生位置">
+      <div class="times"><span id="cur">0:00</span><span id="dur"></span></div>
+      <div class="controls">
+        <button id="back15" aria-label="15秒もどる">−15秒</button>
+        <button id="play" class="play">流す</button>
+        <button id="skip" aria-label="次の回">次の回</button>
+      </div>
+      <p class="status" id="status" role="status"></p>
+    </section>
+
+    <section>
+      <h3>何分で止める？</h3>
+      <div class="chips" id="timers"></div>
+    </section>
+
+    <section>
+      <h3>番組</h3>
+      <div class="chips" id="shows"></div>
+      <p class="note" id="showNote"></p>
+      <ol id="list"></ol>
+      <button id="more" class="more">もっと見る</button>
+    </section>
+  </main>
+  <audio id="audio" preload="none"></audio>
+  <script src="data/radio.js?v=1"></script>
+  <script src="radio.js?v=1"></script>
+</body>
+</html>

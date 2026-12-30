@@ -176,6 +176,7 @@ button { cursor: pointer; }
   overflow: hidden;
 }
 .card .meta { color: var(--muted); font-size: 12px; }
+.card .meta .likes { color: var(--text, inherit); }
 .own-link { color: var(--accent); font-size: 14px; }
 .own-link[hidden] { display: none; }
 .empty { color: var(--muted); text-align: center; padding: 60px 0; }

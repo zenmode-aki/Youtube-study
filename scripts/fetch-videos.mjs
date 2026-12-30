@@ -99,6 +99,7 @@ async function videoDetails(ids) {
         thumbnail: (t.maxres || t.high || t.medium || t.default).url,
         duration: parseDuration(v.contentDetails.duration),
         views: Number(v.statistics.viewCount || 0),
+        likes: Number(v.statistics.likeCount || 0),
         live: v.snippet.liveBroadcastContent !== "none",
       });
     }
@@ -112,7 +113,12 @@ for (const src of config.sources) {
   const playlistId = src.type === "channel" ? "UU" + src.id.slice(2) : src.id;
   const keep = keepFor(src);
   const videos = src.type === "videos" ? (await videoDetails(src.ids)).filter(keep) : await playlistVideos(playlistId, src.limit, keep, src.type === "channel" ? src.since : "", src.shorts).catch((e) => { if (src.category !== "mine") throw e; return []; }); // 動画がまだ0本の新しいチャンネルは、エラーになるので空にする
-  sources.push({ ...src, key: `${src.type}:${src.id}`, videos });
+  // showLikes：いいねの数と日本語の題（ja）を出す。ほかの棚には、いいねの数を書き出さない
+  for (const v of videos) {
+    if (!src.showLikes) { delete v.likes; continue; }
+    if (src.ja?.[v.id]) Object.assign(v, { originalTitle: v.title, title: src.ja[v.id] });
+  }
+  sources.push({ ...src, ja: undefined, key: `${src.type}:${src.id}`, videos });
   console.log(`✔ ${src.name}: ${videos.length}本`);
 }
 

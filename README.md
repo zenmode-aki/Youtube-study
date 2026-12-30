@@ -21,6 +21,8 @@
 - `shorts`：`true` ならショートも入れる（自分のチャンネルだけ）
 - `category`：`categories` の `id` のどれか
 
+いいねの数で並べる棚（🔥 大バズり）は `"type": "videos"` に `"showLikes": true` を付け、`ja` に「動画ID: 日本語の題」を書く。
+
 ## 寝る前ラジオ（radio.html）
 
 日本語と英語の番組を、サイトの中で流すページ。番組が RSS で配っている音声を直接流すので、スマホの画面を消しても音が続く。音声ファイルはこのリポジトリに置かない。番組を足すときは [radio.json](radio.json) の `shows` に1行足す（`npm run radio` で `data/radio.js` を作る）。

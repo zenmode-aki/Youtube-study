@@ -271,6 +271,8 @@ function formatViews(n) {
   if (n >= 1e4) return `${Math.round(n / 1e4)}万回`;
   return `${n}回`;
 }
+const formatLikes = (n) => `👍 ${Math.round(n / 1e4).toLocaleString("ja-JP")}万`;
+const formatTotal = (sec) => (sec < 3600 ? `${Math.round(sec / 60)}分` : `${Math.round(sec / 3600)}時間`);
 function formatAgo(iso) {
   const days = (Date.now() - new Date(iso)) / 864e5;
   if (days < 1) return "今日";
@@ -347,7 +349,7 @@ function render() {
   const totalSec = list.reduce((n, v) => n + v.duration, 0);
   const done = list.filter((v) => progress[v.id]?.watched).length;
   const avg = list.length ? Math.round(list.reduce((n, v) => n + pctOf(v), 0) / list.length) : 0;
-  $("subtitle").textContent = `${list.length}本 · 合計 約${Math.round(totalSec / 3600)}時間 · 視聴済み ${done}本 · 達成率 ${avg}%`;
+  $("subtitle").textContent = `${list.length}本 · 合計 約${formatTotal(totalSec)} · 視聴済み ${done}本 · 達成率 ${avg}%`;
   $("empty").hidden = list.length > 0;
   // 自分のチャンネルを開いたときは、YouTube のページへのリンクを出す
   const own = view.type === "source" ? DATA.sources.find((s) => s.key === view.id && s.category === "mine") : null;
@@ -366,7 +368,9 @@ function render() {
         ${pct && !watched ? `<div class="progress"><span style="width:${pct}%"></span></div>` : ""}
       </div>
       <h3>${esc(v.title)}</h3>
-      <div class="meta">${esc(v.source.name)} · ${formatViews(v.views)} · ${formatAgo(v.publishedAt)}</div>
+      ${v.likes
+        ? `<div class="meta">${v.originalTitle ? `${esc(v.originalTitle)}<br>` : ""}<b class="likes">${formatLikes(v.likes)}</b> · ${esc(v.channelTitle)} · ${formatViews(v.views)}</div>`
+        : `<div class="meta">${esc(v.source.name)} · ${formatViews(v.views)} · ${formatAgo(v.publishedAt)}</div>`}
     </button>`;
   }).join("");
 }
@@ -449,7 +453,7 @@ function openPlayer(index) {
   if (!v) return;
   $("playerTitle").textContent = v.title;
   renderStudyNote("playerStudyNote", v.source);
-  $("playerMeta").textContent = `${v.source.name} · ${formatViews(v.views)} · ${new Date(v.publishedAt).toLocaleDateString("ja-JP")}`;
+  $("playerMeta").textContent = `${v.likes ? `${formatLikes(v.likes)} · ${v.channelTitle}` : v.source.name} · ${formatViews(v.views)} · ${new Date(v.publishedAt).toLocaleDateString("ja-JP")}`;
   $("prevBtn").disabled = pos <= 0;
   $("nextBtn").disabled = pos >= order.length - 1;
   $("workoutLogBtn").hidden = v.source.category !== "workout";

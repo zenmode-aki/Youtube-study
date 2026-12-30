@@ -95,6 +95,11 @@
       "ids": ["4-DmXKf9Bqc", "1xh3QdobG7Y", "HjzRoLRngDE", "u0jaIWcN7Ak", "oC8UTa-puU4", "bN64wRGIUhE"] },
     { "type": "videos", "id": "workout-fav", "name": "お気に入りの筋トレ", "category": "workout",
       "ids": ["D6J_dJrAQMI", "1pG0vMH98jI", "RmRBkt7i3FE"] },
+    { "type": "videos", "id": "buzz-jp", "name": "100万いいね｜日本", "category": "buzz", "showLikes": true,
+      "ids": ["llPzuXLd-Ds", "B6LXjl6qYEU", "nOpe7jEoWKA", "hnBI5OqSXWQ", "LuwPISz6Vc4", "I0KIvNd_J4w", "bXV6w9Th3xE", "2CvnB48kmfM", "VzGQLrkoE2o", "qFTv0B3vECk", "os85IVy_DxY", "-7IHErxZaZ0"],
+      "ja": {"llPzuXLd-Ds": "空手の黒帯（ISSEI）", "B6LXjl6qYEU": "体パズル（ISSEI）", "I0KIvNd_J4w": "じゅんやのおもしろ動画（15秒）"} },
+    { "type": "videos", "id": "buzz-jp-20", "name": "20万いいね以上｜日本", "category": "buzz", "showLikes": true,
+      "ids": ["oKa0DmpaFJU", "cvW4Hq8t1go", "8s2rSSGjA_Y", "5DZvPxQDHSs", "gjHTYzVq7Ms", "OlK3hb4OFxY", "-2XMt7rdlFc", "PIfddjq5Vb8", "jTr90HPuO_s", "z37K6f4GvNQ", "iTkD7gLK9to", "FFb_51KJNUc", "3FyHkJKwyvk", "EdnOaCAIc9k", "Wjgxj1bOM0A", "qQw0oAnRD9c", "njk7VZgY4V4", "5sAw00LWSfE", "wyu5T5eobGY", "pY4VgeE8pIs", "OmvlKMXSse8", "6x_yWHeQ1Zs", "WS2z6zKGMDI", "EpBS--PYXh8", "tGzxvXgZbig", "BSy26aiMv1U", "wlzsVeRS2vY"] },
     { "type": "videos", "id": "buzz-why", "name": "100万いいね｜なぜ？がわかる", "category": "buzz", "showLikes": true,
       "ids": ["KIlYZivq_H4", "IeuTYc8j3eE", "lVryXeXbwGM", "rRAmNz6G3Tk", "t4klesoNObo", "inG9yUZ5vY8", "1WXL1IfivVo", "nbmr2HKNpkg", "UtTqJ9at3Xo", "P11ykXwx4-k", "QAWnEVa9vmw", "zQ2ZJuUJeyo", "rme6PT7-CRI", "k5s1cMNTmGs", "NIAbt_GxPsg", "n8WxkqMRgS4", "kGUcwKWTAMk"],
       "ja": {

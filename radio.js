@@ -24,6 +24,7 @@ let endAt = 0;                         // 止める時刻。0 は止めない
 let errors = 0;
 let lastSave = 0;
 let seeking = false;
+const shelfScroll = {};                // 棚をどこまで横に動かしたか
 
 function clock(sec) {
   sec = Math.max(0, Math.floor(sec || 0));
@@ -34,8 +35,13 @@ function clock(sec) {
 function episodes() {
   return all.filter((e) => e.show.lang === prefs.lang && (prefs.show === "all" || e.show.id === prefs.show)).sort((a, b) => b.date.localeCompare(a.date));
 }
-// まだ聞いていない、いちばん新しい回。全部聞いていたら、いちばん新しい回
-const pick = (list) => list.find((e) => !heard.has(e.id) && e !== current) ?? list.find((e) => e !== current) ?? list[0];
+// 次に流す回。まだ聞いていない回の中から、新しい順（ランダムがオンなら、ばらばら）に選ぶ
+function pick(list) {
+  const others = list.filter((e) => e !== current);
+  const fresh = others.filter((e) => !heard.has(e.id));
+  const from = fresh.length ? fresh : others.length ? others : list;
+  return from[prefs.shuffle ? Math.floor(Math.random() * from.length) : 0];
+}
 
 const el = (tag, props = {}, ...children) => {
   const node = Object.assign(document.createElement(tag), props);
@@ -111,13 +117,27 @@ function pickLibrary(change) {
   renderList();
 }
 function renderShows() {
-  choices($("langs"), [["ja", "日本語"], ["en", "やさしい英語"]], prefs.lang, (lang) => pickLibrary({ lang, show: "all" }));
+  choices($("langs"), [["ja", "日本語"], ["en", "英語"]], prefs.lang, (lang) => pickLibrary({ lang, show: "all" }));
   // 選んでいる番組をもう一度押すと、ぜんぶの番組にもどる
   choices($("shows"), shows.filter((s) => s.lang === prefs.lang).map((s) => [s.id,
-    el("img", { src: s.art, alt: "", width: 52, height: 52, loading: "lazy" }),
-    el("div", {}, el("b", { textContent: s.name }), el("span", { textContent: s.note })),
+    el("img", { src: s.art, alt: "", width: 120, height: 120, loading: "lazy" }),
+    el("b", { textContent: s.name }),
   ]), prefs.show, (id) => pickLibrary({ show: id === prefs.show ? "all" : id }));
-  if (prefs.show === "all") $("shows").firstChild.tabIndex = 0;
+  // テーマごとの棚に分ける
+  const shelves = new Map();
+  shows.filter((s) => s.lang === prefs.lang).forEach((s, i) => {
+    if (!shelves.has(s.group)) shelves.set(s.group, []);
+    shelves.get(s.group).push($("shows").children[i]);
+  });
+  $("shows").replaceChildren(...[...shelves].map(([g, nodes]) => {
+    const shelf = el("div", { className: "shelf" }, ...nodes);
+    shelf.dataset.group = g;
+    return el("div", {}, el("h4", { textContent: window.RADIO_DATA.groups[g] }), shelf);
+  }));
+  document.querySelectorAll(".shelf").forEach((n) => { n.scrollLeft = shelfScroll[n.dataset.group] || 0; n.addEventListener("scroll", () => { shelfScroll[n.dataset.group] = n.scrollLeft; }, { passive: true }); });
+  const chosen = shows.find((s) => s.id === prefs.show);
+  $("showNote").textContent = chosen ? `${chosen.name}：${chosen.note}` : "番組をえらばないと、ぜんぶの番組を新しい順に流します";
+  if (prefs.show === "all") $("shows").querySelector("button").tabIndex = 0;
 }
 
 function renderList() {
@@ -252,6 +272,16 @@ $("miniPlay").addEventListener("click", toggle);
 $("miniTitle").addEventListener("click", () => scrollTo({ top: 0, behavior: "smooth" }));
 $("back15").addEventListener("click", () => { audio.currentTime = Math.max(0, audio.currentTime - 15); });
 $("skip").addEventListener("click", next);
+$("fwd30").addEventListener("click", () => { if (audio.readyState) audio.currentTime = Math.min(audio.duration, audio.currentTime + 30); });
+const renderShuffle = () => $("shuffle").setAttribute("aria-pressed", String(!!prefs.shuffle));
+$("shuffle").addEventListener("click", () => {
+  prefs.shuffle = !prefs.shuffle;
+  save("radio:prefs", prefs);
+  renderShuffle();
+  if (prefs.shuffle && audio.paused) setCurrent(pick(episodes()));
+  else $("message").textContent = prefs.shuffle ? "次の回から、ばらばらに流します" : "次の回から、新しい順に流します";
+});
+renderShuffle();
 $("seek").addEventListener("input", () => {
   seeking = true;
   const total = audio.duration || current.duration;

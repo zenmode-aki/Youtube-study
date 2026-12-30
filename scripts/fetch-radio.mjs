@@ -46,7 +46,7 @@ for (const show of config.shows) {
       .sort((a, b) => b.date.localeCompare(a.date))
       .slice(0, show.limit ?? 30);
     if (!episodes.length) throw new Error("0本でした");
-    shows.push({ id: show.id, name: show.name, lang: show.lang, note: show.note, art: show.art, link: decode(xml.match(/<link>([^<]+)<\/link>/)?.[1] ?? ""), episodes });
+    shows.push({ id: show.id, name: show.name, lang: show.lang, group: show.group, note: show.note, art: show.art, link: decode(xml.match(/<link>([^<]+)<\/link>/)?.[1] ?? ""), episodes });
     console.log(`✔ ${show.name}: ${episodes.length}本`);
   } catch (e) {
     const before = old.shows.find((s) => s.id === show.id);
@@ -55,4 +55,4 @@ for (const show of config.shows) {
   }
 }
 if (!shows.length) throw new Error("1つも読めませんでした");
-await writeFile(OUT, `// npm run radio で自動生成（手で編集しない）\nwindow.RADIO_DATA = ${JSON.stringify({ fetchedAt: new Date().toISOString(), shows }, null, 1)};\n`);
+await writeFile(OUT, `// npm run radio で自動生成（手で編集しない）\nwindow.RADIO_DATA = ${JSON.stringify({ fetchedAt: new Date().toISOString(), groups: config.groups, shows }, null, 1)};\n`);

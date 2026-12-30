@@ -230,6 +230,7 @@ button { cursor: pointer; }
   white-space: nowrap;
 }
 .theme-btn:hover { background: var(--hover); }
+.radio-top { display: none; }
 
 /* ---------- ポイント ---------- */
 .points {
@@ -360,7 +361,9 @@ button { cursor: pointer; }
     box-shadow: var(--shadow);
   }
   .sidebar.open { transform: none; }
-  .menu-btn { display: block; }
+  .menu-btn { display: block; order: -2; min-height: 44px; padding: 6px 14px; }
+  .radio-top { display: inline-flex; align-items: center; order: -1; min-height: 44px; margin-left: auto; padding: 0 18px; border-radius: 999px; background: #1f3a4d; color: #dcf1ff; font-weight: 600; text-decoration: none; }
+  .search { flex-basis: 100%; }
   .main { padding: 0 16px 40px; }
   .grid { grid-template-columns: repeat(auto-fill, minmax(160px, 1fr)); gap: 16px 12px; }
   .player-backdrop { padding: 0; align-items: start; }

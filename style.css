@@ -261,6 +261,8 @@ button { cursor: pointer; }
 .sleep-btn:has(+ .song-btn) { margin-bottom: 8px; }
 .radio-link { margin-bottom: 8px; background: #1f3a4d; color: #dcf1ff; text-align: center; text-decoration: none; }
 .radio-link:hover { background: #28495f; }
+.sozai-link { background: #1d4a3b; color: #dcf5ea; }
+.sozai-link:hover { background: #265c4a; }
 .song-btn { background: #4a2a3d; color: #ffe3f0; }
 .song-btn:hover, .song-btn.active { background: #5c3450; }
 .workout-log-inline { padding: 6px 12px; border-radius: 8px; border: 0; background: #0b8a68; color: #fff; font-weight: 700; }

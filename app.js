@@ -30,12 +30,17 @@ const savePrefs = () => store.set("study:prefs", prefs);
 // ---------- AI・テック ----------
 // 海外Yパパは、題名が AI・テックの話の動画だけを「🤖 AI・テック」に並べる。ほかの動画は一覧に出さず、おやすみモードでだけ流す（2026-12-23）
 const TECH_RE = /AI|ＡＩ|人工知能|ChatGPT|GPT|Claude|Gemini|OpenAI|Anthropic|DeepSeek|生成|ロボット|テック|半導体|NVIDIA|エヌビディア|TPU|テスラ|xAI|SpaceX|Apple|iPhone|Google|マイクロソフト|Microsoft|スマホ|デジタル|技術|EV|電気自動車|自動運転|量子|ビットコイン|暗号|プログラ|エンジニア|データセンター|サーバ|サイバー|ハッカー|詐欺システム|プロンプト|バックドア/;
+// 海外Yパパの歌：題名が歌っぽい短い動画は「🎵 音楽」にも並べる（新しい歌も自動で入る）。題名では分からない歌は、動画IDを書く（2026-12-31）
+const SONG_RE = /歌|ソング|MV|ミュージックビデオ|ミュージカル|ラップ|【音楽のみ】/;
+const Y_PAPA_SONGS = ["1jNuQGYWORc", "g3HuSUCkp58"];
 const yPapa = DATA.sources.find((s) => s.id === "UC8fTn4DsxlAlql3OXJ8syRA");
 if (yPapa) {
   if (!DATA.categories.some((c) => c.id === "tech")) DATA.categories.splice(0, 0, { id: "tech", name: "AI・テック", icon: "🤖" });
   DATA.sources = DATA.sources.filter((s) => s !== yPapa);
   DATA.sources.push({ ...yPapa, key: yPapa.key + ":tech", name: "海外Yパパ（AI・テック）", category: "tech", sleep: false,
     videos: yPapa.videos.filter((v) => TECH_RE.test(v.title)) });
+  DATA.sources.push({ ...yPapa, key: yPapa.key + ":songs", name: "海外Yパパ（歌）", artist: "海外Yパパ", category: "music", sleep: false,
+    videos: yPapa.videos.filter((v) => Y_PAPA_SONGS.includes(v.id) || (SONG_RE.test(v.title) && v.duration <= 600)) });
 }
 
 // ---------- 動画一覧を1つにまとめる ----------
@@ -51,9 +56,8 @@ const pctOf = (v) => {
 };
 const uniqueVideos = allVideos;
 const inProgress = (v) => !progress[v.id]?.watched && pctOf(v) > 0;
-// 歌：「音楽」の分類の動画と、おやすみモードのチャンネル（海外Yパパ）で題名が歌っぽい動画
-const SONG_RE = /歌|ソング|MV|ミュージカル|ラップ|【音楽のみ】/;
-const isSong = (v) => v.source.category === "music" || (v.source.sleep && SONG_RE.test(v.title));
+// 歌：「音楽」の分類の動画
+const isSong = (v) => v.source.category === "music";
 const artistOf = (v) => v.source.artist || v.source.name;
 const keepNormalSpeed = (v) => isSong(v) || v.source.category === "workout";
 const songVideos = [...new Map(uniqueVideos.filter(isSong).map((v) => [v.id, v])).values()];

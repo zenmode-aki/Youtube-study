@@ -7,6 +7,7 @@
     { "id": "workout", "name": "筋トレ", "icon": "💪" },
     { "id": "tech", "name": "AI・テック", "icon": "🤖" },
     { "id": "mental", "name": "メンタル", "icon": "🌿" },
+    { "id": "warai", "name": "お笑い", "icon": "😂" },
     { "id": "entame", "name": "エンタメ", "icon": "🎉" },
     { "id": "music", "name": "音楽", "icon": "🎵" }
   ],
@@ -35,6 +36,9 @@
     { "type": "channel", "id": "UCgbjcHvWSPQ7en0LI5bMqJw", "name": "パンダの温度", "category": "mental", "limit": 30 },
     { "type": "channel", "id": "UCwWhs_6x42TyRM4Wstoq8HA", "name": "The Daily Show", "category": "entame", "limit": 20 },
     { "type": "channel", "id": "UCX6OQ3DkcsbYNE6H8uQQuVA", "name": "MrBeast", "category": "entame", "limit": 20 },
+    { "type": "channel", "id": "UC9UI_fNxTbfEJImAg5Y7pOw", "name": "レインボーコントチャンネル", "category": "warai", "limit": 100 },
+    { "type": "channel", "id": "UChwgNUWPM-ksOP3BbfQHS5Q", "name": "ジャルジャルタワー", "category": "warai", "limit": 100 },
+    { "type": "channel", "id": "UCf-wG6PlxW7rpixx1tmODJw", "name": "ジャルジャルアイランド", "category": "warai", "limit": 100 },
 
     { "type": "playlist", "id": "PLBYwzo4wlAc-P2Vj-t-yLpuBEdc6eFelp", "name": "Mrs. GREEN APPLE", "artist": "Mrs. GREEN APPLE", "category": "music", "limit": "all", "since": "2023-01-01", "minViews": 10000000 },
 

@@ -5,6 +5,7 @@
   "scripts": {
     "fetch": "node scripts/fetch-videos.mjs",
     "radio": "node scripts/fetch-radio.mjs",
+    "ytapi": "node scripts/fetch-ytapi.mjs",
     "start": "node scripts/serve.mjs"
   }
 }

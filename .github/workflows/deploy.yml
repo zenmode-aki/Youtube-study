@@ -38,6 +38,8 @@ jobs:
           if [ -n "$YOUTUBE_API_KEY" ]; then npm run fetch; else echo "Secret がないので、リポジトリ内の data/videos.js をそのまま使います"; fi
       - name: 寝る前ラジオの新しい回を取得
         run: npm run radio || echo "読めなかったので、リポジトリ内の data/radio.js をそのまま使います"
+      - name: 動画プレイヤーの部品の、いまの版を取得
+        run: npm run ytapi || echo "読めなかったので、リポジトリ内の data/yt-api.js をそのまま使います"
       - name: 公開するファイルをまとめる
         run: |
           mkdir _site

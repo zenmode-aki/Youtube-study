@@ -67,6 +67,7 @@
     { "type": "channel", "id": "UCUCeZaZeJbEYAAzvMgrKOPQ", "name": "米津玄師", "artist": "米津玄師", "category": "music", "limit": "all", "minViews": 10000000, "titleMatch": "any" },
     { "type": "channel", "id": "UCR3r-lCLAtrTcr1IvQVQycA", "name": "eill", "artist": "eill", "category": "music", "limit": "all", "minViews": 10000000, "titleMatch": "any" },
 
+    { "type": "channel", "id": "UCP6wIpGHXsd-yuxXfbD7-fQ", "name": "セト（YouTubeの伸ばし方）", "category": "idea", "limit": "all", "shorts": true },
     { "type": "videos", "id": "idea-sozai-ja", "name": "効果音・BGM・素材の使い方（日本語）", "category": "idea",
       "ids": ["T5Qg4UDFJqY", "5VmlGaxVaoQ", "nX0AfnC726M", "Tl45-5E1Y8A", "88Cc0ADSAuw", "cl8FUprlvpM", "yTU02t80ls8", "TxgrTZvmn_E", "l_g6OMfIpdg", "7LWMmMFSWB8", "yY_XDPHLuz8", "uVSA5aQ0XcE", "vM8pauaSoVY", "P43Z7Bzd_DA", "M0IbAbO4dVI", "padkIFgTtlc", "kTusHzd4d3w"] },
     { "type": "videos", "id": "idea-sozai-en", "name": "効果音・BGM・素材の使い方（英語）", "category": "idea",

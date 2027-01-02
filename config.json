@@ -34,6 +34,7 @@
     { "type": "channel", "id": "UCWVUy0yCXnqf419m1vU1AIQ", "name": "Money Mind in 1 Minute（英語・お金）", "category": "mine", "limit": "all", "shorts": true },
     { "type": "channel", "id": "UCobPBtjfy1SOZvdFOjTtItw", "name": "AGIピル", "category": "agipill", "limit": "all" },
     { "type": "channel", "id": "UCgbjcHvWSPQ7en0LI5bMqJw", "name": "パンダの温度", "category": "mental", "limit": 30 },
+    { "type": "channel", "id": "UCkhcE1qjQvwIXh9XJvLzP9Q", "name": "ブッダの教え - 人生の道しるべ", "category": "mental", "limit": "all" },
     { "type": "channel", "id": "UCwWhs_6x42TyRM4Wstoq8HA", "name": "The Daily Show", "category": "entame", "limit": 20 },
     { "type": "channel", "id": "UCX6OQ3DkcsbYNE6H8uQQuVA", "name": "MrBeast", "category": "entame", "limit": 20 },
     { "type": "channel", "id": "UC9UI_fNxTbfEJImAg5Y7pOw", "name": "レインボーコントチャンネル", "category": "warai", "limit": 100 },
